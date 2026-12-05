@@ -31,7 +31,7 @@
 
   const map = new maplibregl.Map({
     container: 'railmap', style: STYLE, center: [-94.9, 33.97], zoom: 8.3,
-    cooperativeGestures: true, attributionControl: { compact: false },
+    scrollZoom: false, attributionControl: { compact: false },
   });
   map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-left');
 
