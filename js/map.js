@@ -5,7 +5,7 @@
 
   const STYLE = 'https://weatherpower.app/maps/weatherpower/style.json';
   const TOWNS = [
-    { name: 'Idabel, OK', re: /\bidabel\b/i, at: [-94.8263, 33.8957] },
+    { name: 'Idabel, OK', re: /\bidabel\b|\blynn (ln|lane)\b/i, at: [-94.8263, 33.8957] },
     { name: 'Garvin, OK', re: /\bgarvin\b/i, at: [-94.9324, 33.9551] },
     { name: 'Millerton, OK', re: /\bmillerton\b/i, at: [-95.0110, 33.9940] },
     { name: 'Valliant, OK', re: /\bvalliant\b/i, at: [-95.0905, 34.0018] },

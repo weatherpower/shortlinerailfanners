@@ -117,6 +117,6 @@ dialog.vertical .viewer-frame { aspect-ratio: 9/16; max-height: 82vh; margin: 0 
   .town { border-left: 0; border-top: 1px solid #2a2a2a; max-height: 420px; }
   .two { grid-template-columns: 1fr; }
 }
-.pin-wrap { position: relative; background: none; border: 0; padding: 0; cursor: pointer; }
+.pin-wrap { background: none; border: 0; padding: 0; cursor: pointer; }
 .pin-wrap.on .pin { background: #fff; box-shadow: 0 0 0 2px #f0884a; }
 .pin-wrap.on { z-index: 2; }
