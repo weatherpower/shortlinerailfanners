@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shortline Railfanners</title>
+<meta name="description" content="Shortline Railfanners: railfanning the Kiamichi Railroad, De Queen &amp; Eastern, BNSF, CPKC and Union Pacific in Southeast Oklahoma and Southwest Arkansas since 2018.">
+<meta property="og:title" content="Shortline Railfanners">
+<meta property="og:description" content="Railfanning Southeast Oklahoma and Southwest Arkansas since 2018.">
+<meta property="og:image" content="https://shortlinerailfanners.com/img/banner.jpg">
+<meta property="og:url" content="https://shortlinerailfanners.com/">
+<meta name="theme-color" content="#111111">
+<link rel="icon" href="img/avatar.jpg">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="./">
+      <img src="img/avatar.jpg" alt="" width="40" height="40">
+      Shortline Railfanners
+    </a>
+    <nav>
+      <a href="#videos">Videos</a>
+      <a href="#shorts">Shorts</a>
+      <a href="#about">About</a>
+      <a href="#weatherpower">WeatherPower</a>
+      <a class="yt" href="https://www.youtube.com/@shortlinerailfanners?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a>
+    </nav>
+  </div>
+</header>
+
+<img class="banner" src="img/banner.jpg" alt="Shortline Railfanners: Kiamichi Railroad 3376 at a crossing">
+
+<main class="wrap">
+
+  <section class="newest">
+    <div class="player" id="latest-player"></div>
+    <div class="newest-text">
+      <h1 id="latest-title">Newest video</h1>
+      <p class="meta" id="latest-meta"></p>
+      <p class="desc" id="latest-desc"></p>
+      <p><a id="latest-link" href="https://www.youtube.com/@shortlinerailfanners" target="_blank" rel="noopener">Watch on YouTube</a></p>
+    </div>
+  </section>
+
+  <section id="videos">
+    <div class="head">
+      <h2>Videos</h2>
+      <input type="search" id="q" placeholder="Search videos" aria-label="Search videos">
+    </div>
+    <div class="tabs" id="chips" role="group" aria-label="Filter by railroad"></div>
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" hidden>Nothing matched that search.</p>
+    <p class="more"><button id="more" hidden>Load more</button></p>
+  </section>
+
+  <section id="shorts">
+    <div class="head">
+      <h2>Shorts</h2>
+      <a href="https://www.youtube.com/@shortlinerailfanners/shorts" target="_blank" rel="noopener">See all on YouTube</a>
+    </div>
+    <div class="shorts" id="shorts-row"></div>
+  </section>
+
+  <section id="about" class="two">
+    <div>
+      <h2>About</h2>
+      <p>Shortline Railfanners started in 2018. Most of what I film is in Southeast Oklahoma and Southwest Arkansas: the Kiamichi Railroad through Idabel and Garvin, the De Queen &amp; Eastern, and the BNSF, CPKC and Union Pacific trains in the area.</p>
+      <p>You'll find horn salutes, local freights, night chases, rare units, the CPKC Holiday Train, some Trainz videos, and storm footage when the weather turns.</p>
+      <p><a href="https://www.youtube.com/@shortlinerailfanners?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a></p>
+    </div>
+    <div id="weatherpower" class="wp">
+      <h2>WeatherPower</h2>
+      <p>I also run <b>WeatherPower</b>, a weather app and website with radar, forecasts and severe weather alerts. WeatherPower also does live coverage on YouTube when storms hit Oklahoma, Arkansas, Texas and Louisiana.</p>
+      <p class="links">
+        <a href="https://weatherpower.app" target="_blank" rel="noopener">weatherpower.app</a>
+        <a href="https://www.youtube.com/@weatherpower" target="_blank" rel="noopener">WeatherPower on YouTube</a>
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    &copy; <span id="year">2026</span> Shortline Railfanners &middot;
+    <a href="https://www.youtube.com/@shortlinerailfanners" target="_blank" rel="noopener">YouTube</a> &middot;
+    <a href="https://weatherpower.app" target="_blank" rel="noopener">WeatherPower</a>
+  </div>
+</footer>
+
+<dialog id="viewer" aria-label="Video player">
+  <div class="viewer-frame" id="viewer-frame"></div>
+  <div class="viewer-info">
+    <span id="viewer-title"></span>
+    <a id="viewer-link" target="_blank" rel="noopener">YouTube</a>
+    <button id="viewer-close">Close</button>
+  </div>
+</dialog>
+
+<script src="js/site.js"></script>
+</body>
+</html>
