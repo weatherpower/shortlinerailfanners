@@ -14,6 +14,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="img/icon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png">
 <link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.css" integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK" crossorigin="anonymous">
 <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
@@ -26,6 +27,7 @@
     </a>
     <nav>
       <a href="#videos">Videos</a>
+      <a href="#map">Map</a>
       <a href="#shorts">Shorts</a>
       <a href="#about">About</a>
       <a href="#weatherpower">WeatherPower</a>
@@ -59,6 +61,22 @@
     <p class="more"><button id="more" hidden>Load more</button></p>
   </section>
 
+  <section id="map">
+    <div class="head">
+      <h2>Railfan map</h2>
+      <span class="note">Towns I've filmed in. Pick one to see the videos from there.</span>
+    </div>
+    <div class="mapbox">
+      <div id="railmap" role="application" aria-label="Map of towns with railfan videos"></div>
+      <div class="town" id="town">
+        <h3 id="town-name"></h3>
+        <p class="town-roads" id="town-roads"></p>
+        <div class="town-list" id="town-list"></div>
+      </div>
+    </div>
+    <p class="note small">Pins mark towns, not exact spots. Always film from public property and stay off the tracks.</p>
+  </section>
+
   <section id="shorts">
     <div class="head">
       <h2>Shorts</h2>
@@ -82,6 +100,14 @@
         <a href="https://www.youtube.com/@weatherpower" target="_blank" rel="noopener">WeatherPower on YouTube</a>
       </p>
     </div>
+    <div id="tnls" class="tnls">
+      <h2>Trainz: TNLS</h2>
+      <p>I also build Trainz and Run 8 content as <b>Texas Northeastern Locomotive Shops</b>: locomotives, rolling stock, scenery, horns and routes, with free releases.</p>
+      <p class="links">
+        <a href="https://www.texasnortheasternlocomotiveshops.com/" target="_blank" rel="noopener">texasnortheasternlocomotiveshops.com</a>
+        <a href="https://discord.gg/kGBF29fuF5" target="_blank" rel="noopener">TNLS Discord</a>
+      </p>
+    </div>
   </section>
 
 </main>
@@ -90,7 +116,8 @@
   <div class="wrap">
     &copy; <span id="year">2026</span> Shortline Railfanners &middot;
     <a href="https://www.youtube.com/@shortlinerailfanners" target="_blank" rel="noopener">YouTube</a> &middot;
-    <a href="https://weatherpower.app" target="_blank" rel="noopener">WeatherPower</a>
+    <a href="https://weatherpower.app" target="_blank" rel="noopener">WeatherPower</a> &middot;
+    <a href="https://www.texasnortheasternlocomotiveshops.com/" target="_blank" rel="noopener">TNLS</a>
   </div>
 </footer>
 
@@ -103,6 +130,8 @@
   </div>
 </dialog>
 
+<script src="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.js" integrity="sha384-5+cfbwT0iiub6VsQAdn6yz16nr6sDiQoHx6tm4O8OVYXHYOxcffFmCJBL0dgdvGp" crossorigin="anonymous"></script>
 <script src="js/site.js"></script>
+<script src="js/map.js"></script>
 </body>
 </html>

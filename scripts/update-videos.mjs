@@ -10,7 +10,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const ENV = process.env.SLR_ENV || 'C:/Users/Josh/Documents/WeBot-Recovered/.env';
 const CHANNEL = 'UCinGoLRCok0tItVSfUMdD3A';
 const UPLOADS = 'UUinGoLRCok0tItVSfUMdD3A';
-const MAX = 150;
+const MAX = 500;
 
 const key = (fs.readFileSync(ENV, 'utf8').match(/^YOUTUBE_API_KEY=(.*)$/m) || [])[1]?.trim();
 if (!key) throw new Error('YOUTUBE_API_KEY not found in ' + ENV);

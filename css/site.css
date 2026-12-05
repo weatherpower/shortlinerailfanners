@@ -88,3 +88,35 @@ dialog.vertical .viewer-frame { aspect-ratio: 9/16; max-height: 82vh; margin: 0 
   .shorts { grid-auto-columns: 140px; }
   #q { width: 50%; }
 }
+
+/* railfan map */
+.note { color: #999; font-size: 14px; }
+.note.small { font-size: 13px; margin: 10px 0 0; }
+.mapbox { display: grid; grid-template-columns: 1fr 380px; border: 1px solid #2a2a2a; height: 480px; }
+#railmap { height: 100%; background: #1a1a1a; }
+.town { border-left: 1px solid #2a2a2a; padding: 14px 16px; overflow-y: auto; background: #151515; }
+.town h3 { margin: 0; color: #fff; font-size: 20px; }
+.town-roads { margin: 2px 0 12px; color: #f0884a; font-size: 14px; font-weight: 600; }
+.town-list .card { display: grid; grid-template-columns: 120px 1fr; gap: 10px; width: 100%; margin-bottom: 12px; align-items: start; }
+.town-list .card h3 { margin: 0 0 2px; font-size: 14px; }
+.town-list .card .dur { font-size: 11px; }
+.pin { background: #f0884a; border: 2px solid #111; border-radius: 50%; color: #111; font: 700 12px/1 "Segoe UI", Arial, sans-serif; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 0 1px #f0884a; }
+.pin { cursor: pointer; }
+.pin-label { position: absolute; left: 50%; bottom: calc(100% + 4px); transform: translateX(-50%); white-space: nowrap; background: #000; color: #fff; border: 1px solid #444; font-size: 12px; font-weight: 600; padding: 2px 6px; pointer-events: none; display: none; }
+.pin-wrap:hover .pin-label, .pin-wrap.on .pin-label { display: block; }
+.maplibregl-ctrl-attrib { background: rgba(0,0,0,.6) !important; color: #999; }
+.maplibregl-ctrl-attrib a { color: #bbb !important; }
+.pin.on { background: #fff; box-shadow: 0 0 0 2px #f0884a; }
+.two { grid-template-columns: 1fr 1fr 1fr; }
+.tnls { border-left: 3px solid #f0884a; padding-left: 20px; }
+.tnls .links { display: flex; flex-wrap: wrap; gap: 18px; }
+@media (max-width: 980px) { .two { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 860px) {
+  .mapbox { grid-template-columns: 1fr; height: auto; }
+  #railmap { height: 340px; }
+  .town { border-left: 0; border-top: 1px solid #2a2a2a; max-height: 420px; }
+  .two { grid-template-columns: 1fr; }
+}
+.pin-wrap { position: relative; background: none; border: 0; padding: 0; cursor: pointer; }
+.pin-wrap.on .pin { background: #fff; box-shadow: 0 0 0 2px #f0884a; }
+.pin-wrap.on { z-index: 2; }
