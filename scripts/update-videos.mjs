@@ -24,6 +24,16 @@ const api = async (p, q) => {
   return j;
 };
 
+// Locomotive numbers like "KRR 4073" or "CPKC 1776" in titles, descriptions and tags.
+const MARKS = 'KRR|BNSF|CPKC|KCSM|KCS|UP|DQE|TOE|CP|NS|CSX|CN|GMTX|SLWC|MRL|FURX|HLCX|CEFX|NREX|LTEX|GATX|EMDX|WAMX|PRLX|AMTK|TXR';
+const UNIT = new RegExp('\\b(' + MARKS + ')\\s?#?\\s?(\\d{2,5})\\b', 'g');
+const SIM = /trainz|run ?8|in loving memory/i; // sims, and the Chevy tribute (MRL4316 was his name, not a sighting)
+const units = (v) => {
+  if (SIM.test(v.snippet.title)) return [];
+  const text = [v.snippet.title, v.snippet.description || '', ...(v.snippet.tags || [])].join('\n');
+  return [...new Set([...text.matchAll(UNIT)].map((m) => m[1] + ' ' + m[2]))];
+};
+
 const secs = (iso) => {
   const m = iso?.match(/P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?/) || [];
   return (+m[1] || 0) * 86400 + (+m[2] || 0) * 3600 + (+m[3] || 0) * 60 + (+m[4] || 0);
@@ -56,6 +66,7 @@ for (let i = 0; i < ids.length; i += 50) {
       stream: !!v.liveStreamingDetails,
       tags: (v.snippet.tags || []).slice(0, 12),
       description: (v.snippet.description || '').slice(0, 300),
+      units: units(v),
     });
   }
 }
@@ -85,5 +96,6 @@ if (process.argv.includes('--push')) {
   const git = (...a) => execFileSync('git', ['-C', ROOT, ...a], { stdio: 'inherit' });
   git('add', 'data/videos.json');
   git('commit', '-m', 'Update video list');
+  git('pull', '--rebase', '--autostash'); // sightings are posted straight to GitHub from the phone
   git('push');
 }

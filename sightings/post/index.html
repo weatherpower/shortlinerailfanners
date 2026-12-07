@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Post a sighting | Shortline Railfanners</title>
+<meta name="description" content="Post a sighting.">
+<meta property="og:title" content="Post a sighting">
+<meta property="og:description" content="Post a sighting.">
+<meta property="og:image" content="https://shortlinerailfanners.com/img/banner.jpg">
+<meta name="theme-color" content="#111111">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/icon-32.png">
+<link rel="apple-touch-icon" href="/img/icon-180.png">
+<link rel="stylesheet" href="/css/site.css?v=20261207c">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="/">
+      <img src="/img/icon-64.png" alt="" width="40" height="40">
+      Shortline Railfanners
+    </a>
+    <nav>
+      <a href="/#videos">Videos</a>
+      <a href="/#tools">Railfan tools</a>
+      <a href="/roster/">Roster</a>
+      <a href="/sightings/">Sightings</a>
+      <a href="/kiamichi/">Kiamichi line</a>
+      <a class="yt" href="https://www.youtube.com/@shortlinerailfanners?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap tool">
+  <section class="postbox">
+    <h1>Post a sighting</h1>
+
+    <div id="setup" hidden>
+      <p>One-time setup on this phone: paste a GitHub token that can edit the <b>shortlinerailfanners</b> repo. It stays saved in this browser only.</p>
+      <label>GitHub token<input id="token" type="password" autocomplete="off" spellcheck="false"></label>
+      <button id="save-token" type="button">Save token</button>
+    </div>
+
+    <form id="post" hidden>
+      <label>When<span class="row"><input id="time" name="time" type="datetime-local" required><button id="now" type="button">Now</button></span></label>
+      <label>Railroad
+        <select name="road" required>
+          <option>KRR</option><option>BNSF</option><option>CPKC</option><option>Union Pacific</option><option>De Queen &amp; Eastern</option><option>Other</option>
+        </select>
+      </label>
+      <label>Direction
+        <select name="direction"><option value="">Not sure</option><option>Eastbound</option><option>Westbound</option><option>Northbound</option><option>Southbound</option></select>
+      </label>
+      <label>Where<input name="place" placeholder="Town or crossing" required></label>
+      <label>Units<input name="units" placeholder="e.g. KRR 4073 leading, 3376 trailing"></label>
+      <label>Notes<textarea name="notes" rows="3" placeholder="Train type, cars, anything cool"></textarea></label>
+      <label>Video link (optional)<input name="video" placeholder="YouTube link"></label>
+      <button type="submit">Post sighting</button>
+      <p id="status" class="status" role="status"></p>
+      <p><button id="forget" type="button" class="linkbtn">Forget token on this phone</button></p>
+    </form>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    &copy; 2026 Shortline Railfanners &middot;
+    <a href="/">Home</a> &middot;
+    <a href="/roster/">Roster</a> &middot;
+    <a href="/horns/">Horns</a> &middot;
+    <a href="/sightings/">Sightings</a> &middot;
+    <a href="/kiamichi/">Kiamichi line</a> &middot;
+    <a href="/scanner/">Scanner</a> &middot;
+    <a href="/guide/">New railfan guide</a> &middot;
+    <a href="https://weatherpower.app" target="_blank" rel="noopener">WeatherPower</a>
+  </div>
+</footer>
+
+<script src="/js/rf.js?v=20261207c"></script>
+<script src="/js/sightings-post.js?v=20261207c"></script>
+</body>
+</html>

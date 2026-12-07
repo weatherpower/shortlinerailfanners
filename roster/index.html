@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Locomotive roster | Shortline Railfanners</title>
+<meta name="description" content="Every locomotive caught on Shortline Railfanners, with a spotting checklist.">
+<meta property="og:title" content="Locomotive roster">
+<meta property="og:description" content="Every locomotive caught on Shortline Railfanners, with a spotting checklist.">
+<meta property="og:image" content="https://shortlinerailfanners.com/img/banner.jpg">
+<meta name="theme-color" content="#111111">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/icon-32.png">
+<link rel="apple-touch-icon" href="/img/icon-180.png">
+<link rel="stylesheet" href="/css/site.css?v=20261207c">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="/">
+      <img src="/img/icon-64.png" alt="" width="40" height="40">
+      Shortline Railfanners
+    </a>
+    <nav>
+      <a href="/#videos">Videos</a>
+      <a href="/#tools">Railfan tools</a>
+      <a href="/roster/">Roster</a>
+      <a href="/sightings/">Sightings</a>
+      <a href="/kiamichi/">Kiamichi line</a>
+      <a class="yt" href="https://www.youtube.com/@shortlinerailfanners?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap tool">
+  <section>
+    <div class="head">
+      <div>
+        <h1>Locomotive roster</h1>
+        <p class="note">Every unit number named in my videos (a couple were caught by family). Tap a unit to see its videos.</p>
+      </div>
+    </div>
+    <div class="checkbar">
+      <span><b>Spotting checklist:</b> tick the ones you've caught yourself. <span id="count"></span></span>
+      <button id="reset" class="linkbtn">Clear my checklist</button>
+    </div>
+    <div class="tabs" id="roads" role="group" aria-label="Filter by railroad"></div>
+    <div class="units" id="units"></div>
+    <p class="note small">Your checklist is saved in this browser only. Units are picked up from video titles and descriptions, so new ones show up when I name them in a video.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    &copy; 2026 Shortline Railfanners &middot;
+    <a href="/">Home</a> &middot;
+    <a href="/roster/">Roster</a> &middot;
+    <a href="/horns/">Horns</a> &middot;
+    <a href="/sightings/">Sightings</a> &middot;
+    <a href="/kiamichi/">Kiamichi line</a> &middot;
+    <a href="/scanner/">Scanner</a> &middot;
+    <a href="/guide/">New railfan guide</a> &middot;
+    <a href="https://weatherpower.app" target="_blank" rel="noopener">WeatherPower</a>
+  </div>
+</footer>
+
+<dialog id="viewer" aria-label="Video player">
+  <div class="viewer-frame" id="viewer-frame"></div>
+  <div class="viewer-info">
+    <span id="viewer-title"></span>
+    <a id="viewer-link" target="_blank" rel="noopener">YouTube</a>
+    <button id="viewer-close">Close</button>
+  </div>
+</dialog>
+
+<script src="/js/rf.js?v=20261207c"></script>
+<script src="/js/roster.js?v=20261207c"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kiamichi Railroad line guide | Shortline Railfanners</title>
+<meta name="description" content="A map of the Kiamichi Railroad with the towns along it and videos from each.">
+<meta property="og:title" content="Kiamichi Railroad line guide">
+<meta property="og:description" content="A map of the Kiamichi Railroad with the towns along it and videos from each.">
+<meta property="og:image" content="https://shortlinerailfanners.com/img/banner.jpg">
+<meta name="theme-color" content="#111111">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/icon-32.png">
+<link rel="apple-touch-icon" href="/img/icon-180.png">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.css" integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK" crossorigin="anonymous">
+<link rel="stylesheet" href="/css/site.css?v=20261207c">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="/">
+      <img src="/img/icon-64.png" alt="" width="40" height="40">
+      Shortline Railfanners
+    </a>
+    <nav>
+      <a href="/#videos">Videos</a>
+      <a href="/#tools">Railfan tools</a>
+      <a href="/roster/">Roster</a>
+      <a href="/sightings/">Sightings</a>
+      <a href="/kiamichi/">Kiamichi line</a>
+      <a class="yt" href="https://www.youtube.com/@shortlinerailfanners?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap tool">
+  <section>
+    <div class="head">
+      <div>
+        <h1>Kiamichi Railroad line guide</h1>
+        <p class="note">The KRR main line in orange and the Paris Sub in yellow. Pick a town to see my videos from there.</p>
+      </div>
+    </div>
+    <div class="mapbox krrbox">
+      <div id="krrmap" role="application" aria-label="Map of the Kiamichi Railroad"></div>
+      <div class="town">
+        <h3>Towns on the line</h3>
+        <ol class="stops" id="stops"></ol>
+      </div>
+    </div>
+    <div id="stop-panel" hidden>
+      <h2 id="stop-name"></h2>
+      <div class="grid" id="stop-videos"></div>
+    </div>
+    <p class="note small">Track from OpenStreetMap. The railroad is private property: watch from public roads and parking areas, never on the tracks or bridges.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    &copy; 2026 Shortline Railfanners &middot;
+    <a href="/">Home</a> &middot;
+    <a href="/roster/">Roster</a> &middot;
+    <a href="/horns/">Horns</a> &middot;
+    <a href="/sightings/">Sightings</a> &middot;
+    <a href="/kiamichi/">Kiamichi line</a> &middot;
+    <a href="/scanner/">Scanner</a> &middot;
+    <a href="/guide/">New railfan guide</a> &middot;
+    <a href="https://weatherpower.app" target="_blank" rel="noopener">WeatherPower</a>
+  </div>
+</footer>
+
+<dialog id="viewer" aria-label="Video player">
+  <div class="viewer-frame" id="viewer-frame"></div>
+  <div class="viewer-info">
+    <span id="viewer-title"></span>
+    <a id="viewer-link" target="_blank" rel="noopener">YouTube</a>
+    <button id="viewer-close">Close</button>
+  </div>
+</dialog>
+
+<script src="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.js" integrity="sha384-5+cfbwT0iiub6VsQAdn6yz16nr6sDiQoHx6tm4O8OVYXHYOxcffFmCJBL0dgdvGp" crossorigin="anonymous"></script>
+<script src="/js/rf.js?v=20261207c"></script>
+<script src="/js/kiamichi.js?v=20261207c"></script>
+</body>
+</html>
