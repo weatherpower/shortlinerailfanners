@@ -29,10 +29,15 @@
   const map = new maplibregl.Map({ container: 'krrmap', style: STYLE, center: [-95.2, 33.9], zoom: 7.4, scrollZoom: false, attributionControl: { compact: false } });
   map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-left');
 
-  Promise.all([fetch('/data/krr-line.json').then((r) => r.json()), loadVideos(), new Promise((ok) => map.on('load', ok))]).then(([line, videos]) => {
-    map.addSource('krr', { type: 'geojson', data: line, attribution: '© OpenStreetMap contributors' });
-    map.addLayer({ id: 'krr-casing', type: 'line', source: 'krr', paint: { 'line-color': '#111', 'line-width': 6 }, layout: { 'line-cap': 'round', 'line-join': 'round' } });
-    map.addLayer({ id: 'krr-line', type: 'line', source: 'krr', paint: { 'line-color': ['match', ['get', 'sub'], 'Paris Sub', '#ffc04a', '#f0884a'], 'line-width': 3 }, layout: { 'line-cap': 'round', 'line-join': 'round' } });
+  const mapReady = new Promise((ok) => (map.loaded() ? ok() : map.on('load', ok)));
+
+  // The town list doesn't wait for the map to draw; the track is added once the map is ready.
+  Promise.all([fetch('/data/krr-line.json').then((r) => r.json()), loadVideos()]).then(([line, videos]) => {
+    mapReady.then(() => {
+      map.addSource('krr', { type: 'geojson', data: line, attribution: '© OpenStreetMap contributors' });
+      map.addLayer({ id: 'krr-casing', type: 'line', source: 'krr', paint: { 'line-color': '#111', 'line-width': 6 }, layout: { 'line-cap': 'round', 'line-join': 'round' } });
+      map.addLayer({ id: 'krr-line', type: 'line', source: 'krr', paint: { 'line-color': ['match', ['get', 'sub'], 'Paris Sub', '#ffc04a', '#f0884a'], 'line-width': 3 }, layout: { 'line-cap': 'round', 'line-join': 'round' } });
+    });
 
     const lines = line.features.map((f) => f.geometry.coordinates);
     const b = new maplibregl.LngLatBounds();
