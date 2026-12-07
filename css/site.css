@@ -139,6 +139,7 @@ dialog.vertical .viewer-frame { aspect-ratio: 9/16; max-height: 82vh; margin: 0 
 .mem-top h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: clamp(44px, 8vw, 72px); line-height: 1.1; margin: 4px 0 6px; }
 .mem-dates { margin: 0; font-family: Georgia, "Times New Roman", serif; font-size: 20px; color: #d9d2c4; }
 .mem-sub { margin: 8px 0 0; font-size: 15px; }
+.mem-aka { margin: 4px 0 0; color: #999; font-size: 15px; }
 .mem-photos { display: grid; grid-template-columns: 0.56fr 1fr; gap: 16px; align-items: center; }
 .mem-photos figure { margin: 0; background: #000; }
 .mem-photos img { width: 100%; height: auto; }
