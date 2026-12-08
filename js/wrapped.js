@@ -152,7 +152,8 @@
         <a class="btn up d2" href="https://www.youtube.com/@shortlinerailfanners?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a>
         <button class="btn ghost up d2" id="share">Share</button>
       </div>
-      <div style="text-align:center"><button class="btn ghost up d3" id="again" style="margin-left:0">Watch again</button></div>`]);
+      <div style="text-align:center"><button class="btn ghost up d3" id="again" style="margin-left:0">Watch again</button></div>
+      <div style="text-align:center"><a class="btn up d4" href="/">&larr; Back to Shortline Railfanners</a></div>`]);
 
     build(S);
   });
