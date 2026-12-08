@@ -231,3 +231,7 @@ dialog.vertical .viewer-frame { aspect-ratio: 9/16; max-height: 82vh; margin: 0 
   .krrbox { height: auto; }
 }
 .unit-meta .credit { color: #f0c27a; font-style: normal; }
+
+/* Last-updated strip under the footer */
+.updated-strip { background: #000; border-top: 1px solid #1f1f1f; color: #777; font-size: 12px; padding: 7px 0; text-align: center; letter-spacing: .02em; }
+.updated-strip span { color: #f0884a; }
