@@ -1,0 +1,294 @@
+{
+ "page": "dqe-history",
+ "count": 23,
+ "voices": {
+  "andrew": {
+   "label": "Andrew",
+   "clips": [
+    {
+     "file": "00-6dcf6ff9e15c.mp3",
+     "hash": "6dcf6ff9e15c",
+     "text": "1900 to 1921",
+     "dur": 2.52
+    },
+    {
+     "file": "01-f9d3ab5b5006.mp3",
+     "hash": "f9d3ab5b5006",
+     "text": "Built to haul Dierks timber",
+     "dur": 1.87
+    },
+    {
+     "file": "02-411166710e4b.mp3",
+     "hash": "411166710e4b",
+     "text": "The Dierks family ran a big lumber business out of Kansas Ci",
+     "dur": 22.58
+    },
+    {
+     "file": "03-4037a7e23d9f.mp3",
+     "hash": "4037a7e23d9f",
+     "text": "Track reached Provo by about 1903 and the company town of Di",
+     "dur": 10.15
+    },
+    {
+     "file": "04-1ad388c9a698.mp3",
+     "hash": "1ad388c9a698",
+     "text": "The Oklahoma side",
+     "dur": 1.87
+    },
+    {
+     "file": "05-9c37c0b3e94b.mp3",
+     "hash": "9c37c0b3e94b",
+     "text": "On October 21, 1910, the family chartered a second railroad,",
+     "dur": 16.8
+    },
+    {
+     "file": "06-5f683c069252.mp3",
+     "hash": "5f683c069252",
+     "text": "The first 24 miles, from Valliant to Broken Bow, opened arou",
+     "dur": 20.14
+    },
+    {
+     "file": "07-9ea58ae116f5.mp3",
+     "hash": "9ea58ae116f5",
+     "text": "The last gap closed in 1921. The TO&E built east from Broken",
+     "dur": 16.03
+    },
+    {
+     "file": "08-637800340f35.mp3",
+     "hash": "637800340f35",
+     "text": "1921 to 1969",
+     "dur": 2.93
+    },
+    {
+     "file": "09-37826653629f.mp3",
+     "hash": "37826653629f",
+     "text": "Lumber town railroads",
+     "dur": 1.87
+    },
+    {
+     "file": "10-706662e43b86.mp3",
+     "hash": "706662e43b86",
+     "text": "These were company railroads, run by the family and staffed ",
+     "dur": 15.67
+    },
+    {
+     "file": "11-d9d304050331.mp3",
+     "hash": "d9d304050331",
+     "text": "Diesels came early. The first was an EMD SW8 switcher, numbe",
+     "dur": 29.88
+    },
+    {
+     "file": "12-3668b5a82d75.mp3",
+     "hash": "3668b5a82d75",
+     "text": "1969 to 2010",
+     "dur": 2.9
+    },
+    {
+     "file": "13-57af49eca671.mp3",
+     "hash": "57af49eca671",
+     "text": "The Weyerhaeuser years",
+     "dur": 1.87
+    },
+    {
+     "file": "14-0c7ad2c69df0.mp3",
+     "hash": "0c7ad2c69df0",
+     "text": "In 1969 Weyerhaeuser bought Dierks Forests: the timberland, ",
+     "dur": 19.58
+    },
+    {
+     "file": "15-7875cf090449.mp3",
+     "hash": "7875cf090449",
+     "text": "More GP40s came over the years. TO&E D-13 was built new in 1",
+     "dur": 28.44
+    },
+    {
+     "file": "16-0a4533bb0fcd.mp3",
+     "hash": "0a4533bb0fcd",
+     "text": "2010 to now",
+     "dur": 1.87
+    },
+    {
+     "file": "17-60a7b0631054.mp3",
+     "hash": "60a7b0631054",
+     "text": "Patriot Rail",
+     "dur": 1.87
+    },
+    {
+     "file": "18-9f912ab61c4b.mp3",
+     "hash": "9f912ab61c4b",
+     "text": "In 2010 Weyerhaeuser sold its short lines, these two include",
+     "dur": 19.61
+    },
+    {
+     "file": "19-d0ff00380cee.mp3",
+     "hash": "d0ff00380cee",
+     "text": "Today it's about 90 miles of track from Valliant, Oklahoma, ",
+     "dur": 31.54
+    },
+    {
+     "file": "20-b010f43a61ef.mp3",
+     "hash": "b010f43a61ef",
+     "text": "Crossing crashes and derailments since 1975",
+     "dur": 3.94
+    },
+    {
+     "file": "21-de5c1f8ab237.mp3",
+     "hash": "de5c1f8ab237",
+     "text": "Every crash at a DQE or TO&E crossing and every derailment t",
+     "dur": 11.02
+    },
+    {
+     "file": "22-4a8769e63024.mp3",
+     "hash": "4a8769e63024",
+     "text": "From FRA reports (Form 57 for crossings, Form 54 for derailm",
+     "dur": 40.56
+    }
+   ],
+   "total": 305.5
+  },
+  "ava": {
+   "label": "Ava",
+   "clips": [
+    {
+     "file": "00-8728c0a11bc8.mp3",
+     "hash": "8728c0a11bc8",
+     "text": "1900 to 1921",
+     "dur": 2.64
+    },
+    {
+     "file": "01-30aa609697a7.mp3",
+     "hash": "30aa609697a7",
+     "text": "Built to haul Dierks timber",
+     "dur": 2.04
+    },
+    {
+     "file": "02-8c35650bea17.mp3",
+     "hash": "8c35650bea17",
+     "text": "The Dierks family ran a big lumber business out of Kansas Ci",
+     "dur": 24.91
+    },
+    {
+     "file": "03-2aa5fe41f952.mp3",
+     "hash": "2aa5fe41f952",
+     "text": "Track reached Provo by about 1903 and the company town of Di",
+     "dur": 10.8
+    },
+    {
+     "file": "04-7bbede1dd5fc.mp3",
+     "hash": "7bbede1dd5fc",
+     "text": "The Oklahoma side",
+     "dur": 1.9
+    },
+    {
+     "file": "05-df12617c2303.mp3",
+     "hash": "df12617c2303",
+     "text": "On October 21, 1910, the family chartered a second railroad,",
+     "dur": 19.27
+    },
+    {
+     "file": "06-93b1462617e7.mp3",
+     "hash": "93b1462617e7",
+     "text": "The first 24 miles, from Valliant to Broken Bow, opened arou",
+     "dur": 22.39
+    },
+    {
+     "file": "07-a77f9b6ff9cb.mp3",
+     "hash": "a77f9b6ff9cb",
+     "text": "The last gap closed in 1921. The TO&E built east from Broken",
+     "dur": 17.81
+    },
+    {
+     "file": "08-a354dd056c30.mp3",
+     "hash": "a354dd056c30",
+     "text": "1921 to 1969",
+     "dur": 3.02
+    },
+    {
+     "file": "09-9dbf0076cc22.mp3",
+     "hash": "9dbf0076cc22",
+     "text": "Lumber town railroads",
+     "dur": 2.06
+    },
+    {
+     "file": "10-b762fc2a5c3c.mp3",
+     "hash": "b762fc2a5c3c",
+     "text": "These were company railroads, run by the family and staffed ",
+     "dur": 17.16
+    },
+    {
+     "file": "11-d92e7ca3a1d2.mp3",
+     "hash": "d92e7ca3a1d2",
+     "text": "Diesels came early. The first was an EMD SW8 switcher, numbe",
+     "dur": 32.47
+    },
+    {
+     "file": "12-bfd928dba53c.mp3",
+     "hash": "bfd928dba53c",
+     "text": "1969 to 2010",
+     "dur": 2.86
+    },
+    {
+     "file": "13-8e9ec246cc84.mp3",
+     "hash": "8e9ec246cc84",
+     "text": "The Weyerhaeuser years",
+     "dur": 1.99
+    },
+    {
+     "file": "14-9e2b4f9814da.mp3",
+     "hash": "9e2b4f9814da",
+     "text": "In 1969 Weyerhaeuser bought Dierks Forests: the timberland, ",
+     "dur": 21.6
+    },
+    {
+     "file": "15-2afc0af5b05f.mp3",
+     "hash": "2afc0af5b05f",
+     "text": "More GP40s came over the years. TO&E D-13 was built new in 1",
+     "dur": 30.6
+    },
+    {
+     "file": "16-2899889d3f6c.mp3",
+     "hash": "2899889d3f6c",
+     "text": "2010 to now",
+     "dur": 1.9
+    },
+    {
+     "file": "17-d480ac36bdad.mp3",
+     "hash": "d480ac36bdad",
+     "text": "Patriot Rail",
+     "dur": 1.87
+    },
+    {
+     "file": "18-c41c09cca291.mp3",
+     "hash": "c41c09cca291",
+     "text": "In 2010 Weyerhaeuser sold its short lines, these two include",
+     "dur": 21.58
+    },
+    {
+     "file": "19-9afb70a2e159.mp3",
+     "hash": "9afb70a2e159",
+     "text": "Today it's about 90 miles of track from Valliant, Oklahoma, ",
+     "dur": 32.78
+    },
+    {
+     "file": "20-6b5b4bba8077.mp3",
+     "hash": "6b5b4bba8077",
+     "text": "Crossing crashes and derailments since 1975",
+     "dur": 4.3
+    },
+    {
+     "file": "21-9b83c230139f.mp3",
+     "hash": "9b83c230139f",
+     "text": "Every crash at a DQE or TO&E crossing and every derailment t",
+     "dur": 12.0
+    },
+    {
+     "file": "22-ec622fb050fc.mp3",
+     "hash": "ec622fb050fc",
+     "text": "From FRA reports (Form 57 for crossings, Form 54 for derailm",
+     "dur": 43.51
+    }
+   ],
+   "total": 331.5
+  }
+ }
+}
