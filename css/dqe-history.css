@@ -1,0 +1,14 @@
+/* DQE / TO&E history page: loads after krr-history.css and swaps in the yellow and blue of the TO&E units. */
+.krrh.dqeh { --maroon: #1c2b47; --maroon-2: #26385a; --paper: #f1ead6; --ink: #1d2230; --rule: #c4b896; background: #1c2b47; }
+.dqeh .top, .dqeh .foot { background: #121c30; border-bottom-color: #26385a; }
+.dqeh .foot { color: #b9c3d6; }
+.dqeh .hero img { border-color: #f2c230; filter: sepia(.15); }
+.dqeh .hero figcaption { color: #c3cbdb; }
+.dqeh .kicker { color: #f2c230; }
+.dqeh .hero-text p { color: #dfe5f0; }
+/* plain yellow band with a thin blue line, like the long hood of a TO&E unit */
+.dqeh .chevrons { height: 22px; opacity: 1; background: linear-gradient(#f2c230 0 15px, #1c2b47 15px 17px, #f2c230 17px); }
+.dqeh .paper a, .dqeh .mapwrap li button { color: #24468a; }
+.dqeh .year, .dqeh .pop-kind { color: #8a6a1c; }
+.dqeh figcaption, .dqeh .note.small { color: #4d4a42; }
+.dqeh figure.map img { background: #fff; }

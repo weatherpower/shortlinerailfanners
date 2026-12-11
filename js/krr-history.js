@@ -1,5 +1,5 @@
-// KRR history page: map of crossing crashes and derailments from FRA data (data/krr-incidents.json).
-// Track geometry: data/krr-line.json, from OpenStreetMap (© OpenStreetMap contributors, ODbL).
+// Railroad history pages (KRR, DQE/TO&E): map of crossing crashes and derailments from FRA data.
+// Settings come from data-* on #incmap; defaults are the KRR page. Track geometry from OpenStreetMap (© OpenStreetMap contributors, ODbL).
 (() => {
   if (!window.maplibregl) return;
   const $ = (s) => document.querySelector(s);
@@ -8,6 +8,9 @@
   const fmtDate = (d) => new Date(d + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
   const money = (n) => '$' + Number(n).toLocaleString('en-US');
   const lower = (s) => (s ? s.charAt(0).toLowerCase() + s.slice(1) : '');
+  const D = document.getElementById('incmap').dataset;
+  const CFG = { inc: D.inc || '/data/krr-incidents.json?v=20261210b', line: D.line || '/data/krr-line.json', rr: D.rr || 'KRR', casing: D.casing || '#381420', track: D.track || '#e9d9bd', tags: D.tags === '1' };
+  const rrTag = (p) => (CFG.tags && p.rr ? ' &middot; ' + esc(p.rr === 'TOE' ? 'TO&E' : p.rr) : '');
 
   const map = new maplibregl.Map({ container: 'incmap', style: STYLE, center: [-95.1, 33.9], zoom: 7.2, scrollZoom: false, attributionControl: { compact: false } });
   map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-left');
@@ -16,18 +19,18 @@
   function popupHtml(p) {
     if (p.kind === 'crash') {
       const hurt = p.killed ? `${p.killed} killed${p.injured ? ', ' + p.injured + ' hurt' : ''}` : p.injured ? `${p.injured} hurt` : 'No one hurt';
-      return `<span class="pop-kind">Crossing crash</span><b>${esc(p.road)}</b>, ${esc(p.town)}, ${esc(p.state)}<br>${fmtDate(p.date)}${p.time ? ', ' + esc(p.time) : ''}<br>`
+      return `<span class="pop-kind">Crossing crash${rrTag(p)}</span><b>${esc(p.road)}</b>, ${esc(p.town)}, ${esc(p.state)}<br>${fmtDate(p.date)}${p.time ? ', ' + esc(p.time) : ''}<br>`
         + `${esc(p.user === 'Auto' ? 'Car' : (p.user || 'Vehicle'))}${p.action ? ' (' + esc(lower(p.action)) + ')' : ''}<br>`
-        + `${p.speed ? 'Train at ' + esc(p.speed) + ' mph. ' : ''}${hurt}.<br><span style="color:#777">Crossing ${esc(p.xing)}</span>`;
+        + `${p.speed ? 'Train at ' + esc(p.speed) + ' mph. ' : ''}${hurt}.${p.xing ? '<br><span style="color:#777">Crossing ' + esc(p.xing) + '</span>' : ''}${p.approx ? '<br><span style="color:#777">Exact spot not reported; shown at the town.</span>' : ''}`;
     }
     const what = [p.locos ? p.locos + ' locomotive' + (p.locos > 1 ? 's' : '') : '', p.cars ? p.cars + ' car' + (p.cars > 1 ? 's' : '') : ''].filter(Boolean).join(' and ');
-    return `<span class="pop-kind">Derailment${p.track && p.track !== 'Main' ? ' &middot; ' + esc(p.track.toLowerCase()) + ' track' : ''}</span><b>${esc(p.town)}, ${esc(p.state)}</b><br>${fmtDate(p.date)}${p.time ? ', ' + esc(p.time) : ''}<br>`
+    return `<span class="pop-kind">Derailment${rrTag(p)}${p.track && p.track !== 'Main' ? ' &middot; ' + esc(p.track.toLowerCase()) + ' track' : ''}</span><b>${esc(p.town)}, ${esc(p.state)}</b><br>${fmtDate(p.date)}${p.time ? ', ' + esc(p.time) : ''}<br>`
       + `${what ? esc(what) + ' off the rails' : 'Derailment'}${p.speed ? ' at ' + esc(p.speed) + ' mph' : ''}.<br>`
       + `Cause: ${esc(p.cause || 'not given')}<br>Damage: ${money(p.cost)}${p.hazmat ? '<br>Hazmat released from ' + p.hazmat + ' car(s)' : ''}`
       + (p.approx ? '<br><span style="color:#777">Exact spot not reported; shown at the town.</span>' : '');
   }
 
-  Promise.all([fetch('/data/krr-incidents.json?v=20261210b').then((r) => r.json()), fetch('/data/krr-line.json').then((r) => r.json())]).then(([inc, line]) => {
+  Promise.all([fetch(CFG.inc).then((r) => r.json()), fetch(CFG.line).then((r) => r.json())]).then(([inc, line]) => {
     const all = inc.features;
     all.forEach((f, i) => { f.id = i; f.properties.year = +f.properties.date.slice(0, 4); });
     const years = [...new Set(all.map((f) => f.properties.year))].sort();
@@ -56,15 +59,15 @@
       const crashes = list.filter((f) => f.properties.kind === 'crash'), derails = list.filter((f) => f.properties.kind === 'derail');
       const killed = crashes.reduce((s, f) => s + f.properties.killed, 0), hurt = crashes.reduce((s, f) => s + f.properties.injured, 0);
       const from = Math.min(+$('#f-from').value, +$('#f-to').value), to = Math.max(+$('#f-from').value, +$('#f-to').value);
-      $('#map-sum').textContent = `From ${from} to ${to}, the FRA has ${crashes.length} crash${crashes.length === 1 ? '' : 'es'} at KRR crossings`
-        + (crashes.length ? ` (${hurt} people hurt${killed ? ', ' + killed + ' killed' : ''})` : '') + ` and ${derails.length} KRR derailment${derails.length === 1 ? '' : 's'}.`;
+      $('#map-sum').textContent = `From ${from} to ${to}, the FRA has ${crashes.length} crash${crashes.length === 1 ? '' : 'es'} at ${CFG.rr} crossings`
+        + (crashes.length ? ` (${hurt} people hurt${killed ? ', ' + killed + ' killed' : ''})` : '') + ` and ${derails.length} ${CFG.rr} derailment${derails.length === 1 ? '' : 's'}.`;
 
       const src = map.getSource && map.getSource('inc');
       if (src) src.setData({ type: 'FeatureCollection', features: list });
 
       // crossings hit more than once
       const by = {};
-      crashes.forEach((f) => (by[f.properties.xing] ??= []).push(f));
+      crashes.forEach((f) => (by[f.properties.xing || f.properties.road + '|' + f.properties.town] ??= []).push(f));
       const worst = Object.values(by).filter((a) => a.length > 1).sort((a, b) => b.length - a.length).slice(0, 8);
       $('#worst').innerHTML = worst.length ? worst.map((a, i) => `<li><button data-w="${i}">${esc(a[0].properties.road)}, ${esc(a[0].properties.town)}</button> <span>${a.length} crashes</span></li>`).join('') : '<li>None hit more than once in these years.</li>';
       $('#worst').onclick = (e) => { const x = e.target.closest('[data-w]'); if (x) fly(worst[+x.dataset.w].at(-1)); };
@@ -78,8 +81,8 @@
       map.resize();
       map.fitBounds(b, { padding: 30, duration: 0 });
       map.addSource('krr', { type: 'geojson', data: line, attribution: '© OpenStreetMap contributors' });
-      map.addLayer({ id: 'krr-casing', type: 'line', source: 'krr', paint: { 'line-color': '#381420', 'line-width': 6 }, layout: { 'line-cap': 'round', 'line-join': 'round' } });
-      map.addLayer({ id: 'krr-line', type: 'line', source: 'krr', paint: { 'line-color': '#e9d9bd', 'line-width': 2.5 }, layout: { 'line-cap': 'round', 'line-join': 'round' } });
+      map.addLayer({ id: 'krr-casing', type: 'line', source: 'krr', paint: { 'line-color': CFG.casing, 'line-width': 6 }, layout: { 'line-cap': 'round', 'line-join': 'round' } });
+      map.addLayer({ id: 'krr-line', type: 'line', source: 'krr', paint: { 'line-color': CFG.track, 'line-width': 2.5 }, layout: { 'line-cap': 'round', 'line-join': 'round' } });
       map.addSource('inc', { type: 'geojson', data: { type: 'FeatureCollection', features: current() }, attribution: 'FRA' });
       map.addLayer({ id: 'inc', type: 'circle', source: 'inc', paint: {
         'circle-color': ['match', ['get', 'kind'], 'crash', '#d7263d', '#f2a516'],
