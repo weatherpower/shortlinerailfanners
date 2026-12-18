@@ -119,6 +119,8 @@ def apply(path):
     if top in ('roster', 'horns', 'kiamichi', 'scanner', 'guide', 'sightings'):
         s = page_head(s, SECTION.get(top, ''))
     s = re.sub(r'<script src="/js/nav\.js\?v=[^"]*"></script>\n?', '', s)
+    s = re.sub(r'<script src="/js/updated\.js\?v=[^"]*"></script>\n?', '', s)
+    s = s.replace('</body>', '<script src="/js/updated.js?v=20261218a"></script>\n</body>', 1)
     s = s.replace('</body>', f'<script src="/js/nav.js?v={JSV}"></script>\n</body>', 1)
     open(path, 'w', encoding='utf-8', newline='\n').write(s)
     return True
