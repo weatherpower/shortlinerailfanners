@@ -2,7 +2,7 @@
 Run: python scripts/build_locos.py   (then bump nothing: pages link css/locos.css?v=VER)"""
 import json, os, html, re, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-VER = '20261217b'
+VER = '20261217c'
 L = json.load(open(os.path.join(ROOT, 'data/locos.json'), encoding='utf-8'))
 V = json.load(open(os.path.join(ROOT, 'data/videos.json'), encoding='utf-8'))
 V = V['videos'] if isinstance(V, dict) else V
@@ -83,7 +83,7 @@ def vid_grid(vs):
 
 
 
-PAINT = {'gw': 'Genesee & Wyoming orange, black and yellow', 'red': 'red and gray', 'helm': 'Helm lease unit (HLCX)'}
+PAINT = {'gw': 'Genesee & Wyoming orange, black and yellow', 'red': 'red and gray', 'helm': 'Helm blue, from its HLCX lease days'}
 def render_block(b):
     k = b[0]
     if k == 'p': return f'<p>{e(b[1])}</p>'

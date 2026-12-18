@@ -15,6 +15,10 @@
   "rrpa": {
    "name": "Railroad Picture Archives, KRR roster",
    "url": "http://www.rrpicturearchives.net/locoList.aspx?id=KRR"
+  },
+  "rrpa7167": {
+   "name": "Railroad Picture Archives, HLCX 7167",
+   "url": "https://www.rrpicturearchives.net/locoPicture.aspx?id=2585"
   }
  },
  "units": [
@@ -607,32 +611,38 @@
    "num": "7167",
    "model": "SD40-2",
    "builder": "GMD",
-   "built": "August 1979",
+   "built": "September 1979",
    "serial": "A3769",
    "hp": "3,000 hp, 16-cylinder EMD 645",
    "first": "Burlington Northern 7167",
    "chain": [
     "Burlington Northern 7167",
+    "BNSF 7167 (BN number, BNSF paint)",
     "Helm lease HLCX 7167",
-    "Dallas, Garland & Northeastern (HLCX 7167)",
-    "On the Kiamichi as HLCX 7167"
+    "Leased to NS, CSX and the DGNO",
+    "Sold to the Kiamichi as KRR 7167"
    ],
    "sources": [
     "trainweb",
-    "dieselshop"
+    "dieselshop",
+    "rrpa7167"
    ],
    "paint": "helm",
-   "note": "Trainweb gives August 1979 and The Diesel Shop gives September 1979. Both agree on serial A3769.",
-   "blurb": "A Burlington Northern SD40-2 built in Canada in 1979. It is a Helm lease unit, HLCX 7167, and it has never changed its number.",
+   "note": "Trainweb gives August 1979; The Diesel Shop and Railroad Picture Archives give September 1979. All agree on serial A3769.",
+   "blurb": "A Burlington Northern SD40-2 built in Canada in 1979. It spent years as a blue Helm lease unit before the Kiamichi bought it, and it has never changed its number.",
    "history": [],
    "story": [
     [
      "p",
-     "7167 is not a Kiamichi engine. It belongs to Helm, a locomotive leasing company, and runs on the Kiamichi as HLCX 7167. It also still carries the number it was born with."
+     "7167 has carried the same number since the day it was built. It spent most of its life as a rented engine before the Kiamichi bought it."
+    ],
+    [
+     "h",
+     "Built in Canada for Burlington Northern"
     ],
     [
      "p",
-     "General Motors Diesel built it in London, Ontario in 1979 as Burlington Northern 7167, serial A3769."
+     "It was delivered to Burlington Northern as SD40-2 7167 in September 1979, serial A3769. EMD's main plant in La Grange, Illinois had a backlog of orders, so this one was built at General Motors Diesel in London, Ontario instead."
     ],
     [
      "p",
@@ -640,11 +650,27 @@
     ],
     [
      "h",
-     "Helm"
+     "BNSF paint, BN number"
     ],
     [
      "p",
-     "After BN it went to Helm as HLCX 7167. Leasing companies like Helm rent engines to railroads that need extra power, and 7167 was leased to the Dallas, Garland & Northeastern around Dallas before it showed up on the Kiamichi."
+     "Burlington Northern merged with the Santa Fe in 1995 to form BNSF. In May 1998 7167 was repainted into BNSF colors but kept its Burlington Northern number. It was actually a leased engine, and in January 2000, when the lease ran out, it went back to its owner, Helm."
+    ],
+    [
+     "h",
+     "Helm blue"
+    ],
+    [
+     "p",
+     "As HLCX 7167 it got Helm's plain blue paint and was rented out wherever power was needed. It has been photographed working for Norfolk Southern in Georgia, for CSX in Ohio, and on a Dallas, Garland & Northeastern mixed freight in Texas in 2012."
+    ],
+    [
+     "h",
+     "Kiamichi 7167"
+    ],
+    [
+     "p",
+     "Helm then sold it to the Kiamichi, and it is now KRR 7167, still wearing Helm blue."
     ],
     [
      "video",
@@ -653,12 +679,12 @@
     ],
     [
      "video",
-     "5HhcTmd0Y4g",
-     "7167 on a Friday morning, September 2023."
+     "kTXFIKma3EU",
+     "They ran 7167 through Idabel, April 2022."
     ]
    ],
    "hero": "kTXFIKma3EU",
-   "mark": "HLCX"
+   "mark": "KRR"
   }
  ]
 }
