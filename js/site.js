@@ -110,7 +110,7 @@
     .then((data) => {
       all = data.videos;
       longs = all.filter((v) => !v.short);
-      document.getElementById('year').textContent = new Date().getFullYear();
+      const yr = document.getElementById('year'); if (yr) yr.textContent = new Date().getFullYear();
       const live = all.find((v) => v.live);
       renderLatest(live || longs[0] || all[0]);
       $('#shorts-row').innerHTML = all.filter((v) => v.short).slice(0, 16).map((v) => card(v, true)).join('');

@@ -54,12 +54,48 @@ def header(section=''):
             '      <a class="yt" href="https://www.youtube.com/@shortlinerailfanners?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a>\n'
             '    </nav>\n  </div>\n</header>')
 
+FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
+         '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&display=swap">')
+LABEL = {k: l for k, l, _ in MENU}
+KEEP_FOOT = ('chevy',)  # pages with their own footer
+
+def footer():
+    cols = ''.join(f'<div><h4>{label}</h4>' + ''.join(
+        f'<a href="{h}"{" target=\"_blank\" rel=\"noopener\"" if h.startswith("http") else ""}>{t}</a>' for h, t, _ in items) + '</div>'
+        for key, label, items in MENU)
+    return ('<footer class="foot">\n  <div class="wrap foot-grid">\n'
+            '    <div class="foot-brand"><a class="brand" href="/"><img src="/img/icon-64.png" alt="" width="36" height="36">Shortline Railfanners</a>'
+            '<p>Railfanning the Kiamichi Railroad and the shortlines and mainlines around southeast Oklahoma, northeast Texas and southwest Arkansas.</p>'
+            '<p class="foot-wp">Weather for every chase from <a href="https://weatherpower.app" target="_blank" rel="noopener">WeatherPower</a>.</p></div>\n'
+            f'    {cols}\n  </div>\n  <div class="wrap foot-base">&copy; 2026 Shortline Railfanners &middot; Always watch trains from public property.</div>\n</footer>')
+
+def page_head(s, section):
+    """Move a plain page title + intro into a header band under the menu."""
+    if '<div class="page-head">' in s: return s
+    kicker = LABEL.get(section, '')
+    m = re.search(r'<div class="head">\s*<div>\s*<h1>(.*?)</h1>\s*<p class="note">(.*?)</p>\s*</div>', s, re.S)
+    if m:
+        s = s[:m.start()] + '<div class="head">' + s[m.end():]
+    else:
+        m = re.search(r'<section class="prose">\s*<h1>(.*?)</h1>\s*<p>(.*?)</p>', s, re.S)
+        if not m: return s
+        s = s[:m.start()] + '<section class="prose">' + s[m.end():]
+    band = (f'<div class="page-head"><div class="wrap">' + (f'<p class="kicker">{kicker}</p>' if kicker else '') +
+            f'<h1>{m.group(1)}</h1><p class="lead">{m.group(2)}</p></div></div>\n')
+    return s.replace('</header>\n', '</header>\n' + band, 1)
+
 def apply(path):
     rel = os.path.relpath(path, ROOT).replace('\\', '/')
     top = rel.split('/')[0] if '/' in rel else ''
     s = open(path, encoding='utf-8').read()
     if '<header class="top">' not in s: return False
     s = re.sub(r'<header class="top">.*?</header>', lambda m: header(SECTION.get(top, '')), s, count=1, flags=re.S)
+    if 'fonts.googleapis.com/css2?family=Barlow+Condensed' not in s:
+        s = re.sub(r'(<link rel="stylesheet" href="/?css/site\.css)', FONTS + '\n' + r'\1', s, count=1)
+    if top not in KEEP_FOOT:
+        s = re.sub(r'<footer class="foot">.*?</footer>', lambda m: footer(), s, count=1, flags=re.S)
+    if top in ('roster', 'horns', 'kiamichi', 'scanner', 'guide', 'sightings'):
+        s = page_head(s, SECTION.get(top, ''))
     s = re.sub(r'<script src="/js/nav\.js\?v=[^"]*"></script>\n?', '', s)
     s = s.replace('</body>', f'<script src="/js/nav.js?v={JSV}"></script>\n</body>', 1)
     open(path, 'w', encoding='utf-8', newline='\n').write(s)
