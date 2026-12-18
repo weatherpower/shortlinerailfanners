@@ -66,6 +66,7 @@ SAY = [
     (r'\bSt\. Louis', 'Saint Louis'), (r'\bLn\b', 'Lane'),
     (r'(\d)\s*–\s*(\d)', r'\1 to \2'), ('–', '-'), ('&', ' and '), ('—', ', '),
     (r'\bEMD\b', 'E M D'), (r'\bGE\b', 'G E'),
+    (r'\bUP\b', 'U P'), (r'\bSTB\b', 'S T B'), (r'\bFD (\d+)', r'F D \1'), (r'Sub-No\.', 'sub number'),
 ]
 
 
