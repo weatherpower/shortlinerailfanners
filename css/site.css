@@ -235,3 +235,11 @@ dialog.vertical .viewer-frame { aspect-ratio: 9/16; max-height: 82vh; margin: 0 
 /* Last-updated strip under the footer */
 .updated-strip { background: #000; border-top: 1px solid #1f1f1f; color: #777; font-size: 12px; padding: 7px 0; text-align: center; letter-spacing: .02em; }
 .updated-strip span { color: #f0884a; }
+
+/* news header: top of home page */
+.news-band { background: #1a1a1a; border-bottom: 1px solid #262626; border-left: 5px solid #f0884a; }
+.news-band .wrap { display: flex; align-items: center; gap: 8px 16px; padding: 12px 0; font-size: 15px; color: #ccc; }
+.news-band .tag { flex: none; background: #f0884a; color: #111; font-weight: 700; font-size: 13px; padding: 3px 8px; border-radius: 2px; }
+.news-band b { color: #fff; }
+.news-band .more { flex: none; font-weight: 600; }
+@media (max-width: 860px) { .news-band .wrap { flex-wrap: wrap; } }
