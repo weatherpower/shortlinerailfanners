@@ -12,22 +12,20 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/img/icon-32.png">
 <link rel="apple-touch-icon" href="/img/icon-180.png">
-<link rel="stylesheet" href="/css/site.css?v=20261218a">
+<link rel="stylesheet" href="/css/site.css?v=20261218b">
 </head>
 <body>
 
 <header class="top">
   <div class="wrap top-in">
-    <a class="brand" href="/">
-      <img src="/img/icon-64.png" alt="" width="40" height="40">
-      Shortline Railfanners
-    </a>
-    <nav>
-      <a href="/#videos">Videos</a>
-      <a href="/#tools">Railfan tools</a>
-      <a href="/roster/">Roster</a>
-      <a href="/sightings/">Sightings</a>
-      <a href="/kiamichi/">Kiamichi line</a>
+    <a class="brand" href="/"><img src="/img/icon-64.png" alt="" width="40" height="40">Shortline Railfanners</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mainnav">Menu</button>
+    <nav id="mainnav" class="mainnav" aria-label="Main">
+      <div class="dd"><button type="button" aria-expanded="false">Videos<i aria-hidden="true"></i></button><div class="menu"><a href="/#videos"><b>All videos</b><span>Search every video, filter by railroad</span></a><a href="/#shorts"><b>Shorts</b><span>Quick clips</span></a><a href="/sightings/"><b>Sightings</b><span>What's been moving lately</span></a></div></div>
+      <div class="dd"><button type="button" aria-expanded="false">Locomotives<i aria-hidden="true"></i></button><div class="menu"><a href="/locomotives/"><b>Kiamichi locomotives</b><span>Where each engine came from</span></a><a href="/locomotives/#leased"><b>Leased units</b><span>Engines on loan from other railroads</span></a><a href="/roster/"><b>Roster and checklist</b><span>Every unit I've caught</span></a><a href="/horns/"><b>Horn library</b><span>Horn salutes and horn shows</span></a></div></div>
+      <div class="dd"><button type="button" aria-expanded="false">History<i aria-hidden="true"></i></button><div class="menu"><a href="/krr-history/"><b>Kiamichi Railroad history</b><span>1901 to today, with read-aloud</span></a><a href="/dqe-history/"><b>DQE and TO&amp;E history</b><span>The Dierks lumber railroads</span></a><a href="/trackage-rights/"><b>Trackage rights, 2027</b><span>Proposed KRR rights on UP, Durant to Denison</span></a></div></div>
+      <div class="dd cur"><button type="button" aria-expanded="false">Railfanning<i aria-hidden="true"></i></button><div class="menu"><a href="/kiamichi/"><b>Kiamichi line guide</b><span>The KRR on the map, town by town</span></a><a href="/#map"><b>Railfan map</b><span>Spots and crossings</span></a><a href="/#forecast"><b>Railfan forecast</b><span>Golden-hour light, from WeatherPower</span></a><a href="/scanner/"><b>Scanner frequencies</b><span>KRR, CPKC, BNSF, UP and DQE</span></a><a href="/guide/"><b>New railfan guide</b><span>Safety and the words you will hear</span></a></div></div>
+      <div class="dd"><button type="button" aria-expanded="false">About<i aria-hidden="true"></i></button><div class="menu"><a href="/#about"><b>About the channel</b></a><a href="/chevy/"><b>Chevy's tribute</b><span>Sooner State Railfan, 2010 to 2026</span></a><a href="/wrapped/"><b>2026 Wrapped</b><span>My year in railfanning</span></a><a href="https://weatherpower.app" target="_blank" rel="noopener"><b>WeatherPower</b><span>Weather by the same guy</span></a></div></div>
       <a class="yt" href="https://www.youtube.com/@shortlinerailfanners?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a>
     </nav>
   </div>
@@ -98,5 +96,6 @@
 </footer>
 
 <script src="/js/updated.js?v=20261207a"></script>
+<script src="/js/nav.js?v=20261218a"></script>
 </body>
 </html>

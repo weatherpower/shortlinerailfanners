@@ -35,7 +35,7 @@ def page(title, desc, body, image=None, path='', body_class=''):
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/img/icon-32.png">
 <link rel="apple-touch-icon" href="/img/icon-180.png">
-<link rel="stylesheet" href="/css/site.css?v=20261218a">
+<link rel="stylesheet" href="/css/site.css?v=20261218b">
 <link rel="stylesheet" href="/css/locos.css?v={VER}">
 </head>
 <body class="{body_class}">
@@ -126,6 +126,9 @@ for i, u in enumerate(units):
 
 write('locomotives/index.html', page('Kiamichi locomotives', 'The real history of every Kiamichi Railroad engine I have filmed, from its first railroad to today.',
   '<div class="wrap"><h1 style="margin-top:28px">Kiamichi locomotives</h1><p class="sub">The engines I film on the Kiamichi Railroad, and where each one really came from. Every unit started on a different railroad, some more than 50 years ago.</p>'
-  f'<div class="locos">{"".join(cards)}</div><h2 style="margin-top:36px">Leased units</h2><p class="sub" style="font-size:16px">Engines from other railroads working on the Kiamichi.</p><div class="locos">{"".join(lease_cards)}</div><p class="note small" style="margin-top:24px">Histories come from published locomotive rosters, which are linked on each page. Where they disagree, the page says so. Looking for every unit I have caught? See the <a href="/roster/">roster</a>.</p></div>',
+  f'<div class="locos">{"".join(cards)}</div><h2 id="leased" style="margin-top:36px">Leased units</h2><p class="sub" style="font-size:16px">Engines from other railroads working on the Kiamichi.</p><div class="locos">{"".join(lease_cards)}</div><p class="note small" style="margin-top:24px">Histories come from published locomotive rosters, which are linked on each page. Where they disagree, the page says so. Looking for every unit I have caught? See the <a href="/roster/">roster</a>.</p></div>',
   path='locomotives/'))
 print('built', len(units), 'unit pages')
+
+import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import nav; nav.apply_all()

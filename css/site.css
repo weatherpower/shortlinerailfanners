@@ -79,7 +79,6 @@ dialog.vertical .viewer-frame { aspect-ratio: 9/16; max-height: 82vh; margin: 0 
 
 @media (max-width: 860px) {
   .newest, .two { grid-template-columns: 1fr; }
-  nav a:not(.yt) { display: none; }
 }
 @media (max-width: 560px) {
   .brand { font-size: 16px; }
@@ -243,3 +242,34 @@ dialog.vertical .viewer-frame { aspect-ratio: 9/16; max-height: 82vh; margin: 0 
 .news-band b { color: #fff; }
 .news-band .more { flex: none; font-weight: 600; }
 @media (max-width: 860px) { .news-band .wrap { flex-wrap: wrap; } }
+
+/* Main menu (scripts/nav.py) */
+.top { position: sticky; top: 0; z-index: 50; }
+.mainnav { display: flex; align-items: center; gap: 4px; }
+.mainnav .dd { position: relative; }
+.mainnav .dd > button { background: none; border: 0; color: #ccc; font: inherit; font-size: 15px; padding: 18px 12px; cursor: pointer; display: flex; align-items: center; gap: 6px; }
+.mainnav .dd > button i { width: 7px; height: 7px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg) translateY(-2px); opacity: .7; }
+.mainnav .dd > button:hover, .mainnav .dd.open > button { color: #fff; }
+.mainnav .dd.cur > button { color: #fff; box-shadow: inset 0 -3px 0 #f0884a; }
+.mainnav .menu { display: none; position: absolute; top: 100%; left: 0; min-width: 270px; background: #161616; border: 1px solid #2a2a2a; border-top: 3px solid #f0884a; padding: 6px; box-shadow: 0 12px 30px rgba(0,0,0,.5); }
+.mainnav .dd:last-of-type .menu { left: auto; right: 0; }
+.mainnav .dd.open .menu { display: block; }
+@media (hover: hover) and (min-width: 861px) { .mainnav .dd:hover .menu { display: block; } }
+.mainnav .menu a { display: block; padding: 9px 12px; color: #ddd; border-radius: 2px; }
+.mainnav .menu a:hover { background: #222; text-decoration: none; }
+.mainnav .menu b { display: block; font-weight: 600; color: #fff; font-size: 15px; }
+.mainnav .menu span { display: block; font-size: 13px; color: #999; margin-top: 1px; }
+.mainnav .yt { margin-left: 10px; }
+.menu-btn { display: none; background: none; border: 1px solid #444; color: #fff; font: inherit; font-size: 15px; padding: 6px 14px; border-radius: 2px; cursor: pointer; }
+@media (max-width: 860px) {
+  .menu-btn { display: block; }
+  .mainnav { display: none; position: absolute; left: 0; right: 0; top: 100%; background: #111; border-bottom: 1px solid #262626; flex-direction: column; align-items: stretch; gap: 0; padding: 6px 16px 18px; max-height: calc(100vh - 58px); overflow-y: auto; }
+  .mainnav.show { display: flex; }
+  .mainnav .dd > button { width: 100%; justify-content: space-between; padding: 14px 2px; border-bottom: 1px solid #222; font-size: 17px; }
+  .mainnav .dd.cur > button { box-shadow: none; color: #f0884a; }
+  .mainnav .menu { position: static; display: none; border: 0; box-shadow: none; padding: 4px 0 8px; min-width: 0; background: none; }
+  .mainnav .dd.open .menu { display: block; }
+  .mainnav .yt { margin: 16px 0 0; text-align: center; padding: 10px; }
+  .top-in { position: relative; }
+}
+section[id], [id] { scroll-margin-top: 72px; }
