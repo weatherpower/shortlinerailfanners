@@ -330,7 +330,7 @@ section { padding: 40px 0 8px; }
 .news-band { border-left: 0; background: #161616; }
 .news-band .wrap { padding: 10px 0; }
 .mem-band .wrap { padding: 8px 0; font-size: 14px; }
-.banner { max-height: 340px; }
+.banner { display: block; height: auto; max-height: none; }
 .newest h1 { font-size: 32px; }
 
 /* footer */

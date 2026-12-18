@@ -19,7 +19,7 @@ def videos_for(num, extra=()):
     return sorted(out, key=lambda x: x.get('published', ''), reverse=True)
 
 def page(title, desc, body, image=None, path='', body_class=''):
-    img = image or 'https://shortlinerailfanners.com/img/banner.jpg'
+    img = image or 'https://shortlinerailfanners.com/img/share-3392.jpg'
     return f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -35,7 +35,7 @@ def page(title, desc, body, image=None, path='', body_class=''):
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/img/icon-32.png">
 <link rel="apple-touch-icon" href="/img/icon-180.png">
-<link rel="stylesheet" href="/css/site.css?v=20261218j">
+<link rel="stylesheet" href="/css/site.css?v=20261218k">
 <link rel="stylesheet" href="/css/locos.css?v={VER}">
 </head>
 <body class="{body_class}">
