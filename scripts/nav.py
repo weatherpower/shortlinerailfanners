@@ -85,7 +85,7 @@ def footer():
             '    <div class="foot-brand"><a class="brand" href="/"><img src="/img/icon-64.png" alt="" width="36" height="36">Shortline Railfanners</a>'
             '<p>Railfanning the Kiamichi Railroad and the shortlines and mainlines around southeast Oklahoma, northeast Texas and southwest Arkansas.</p>'
             '<p class="foot-wp">Weather for every chase from <a href="https://weatherpower.app" target="_blank" rel="noopener">WeatherPower</a>.</p></div>\n'
-            f'    {cols}\n  </div>\n  <div class="wrap foot-base">&copy; 2026 Shortline Railfanners &middot; Always watch trains from public property.</div>\n</footer>')
+            f'    {cols}\n  </div>\n  <div class="wrap foot-base"><span>&copy; 2026 Shortline Railfanners &middot; Always watch trains from public property.</span></div>\n</footer>')
 
 def page_head(s, section):
     """Move a plain page title + intro into a header band under the menu."""
@@ -120,7 +120,7 @@ def apply(path):
         s = page_head(s, SECTION.get(top, ''))
     s = re.sub(r'<script src="/js/nav\.js\?v=[^"]*"></script>\n?', '', s)
     s = re.sub(r'<script src="/js/updated\.js\?v=[^"]*"></script>\n?', '', s)
-    s = s.replace('</body>', '<script src="/js/updated.js?v=20261218a"></script>\n</body>', 1)
+    s = s.replace('</body>', '<script src="/js/updated.js?v=20261218b"></script>\n</body>', 1)
     s = s.replace('</body>', f'<script src="/js/nav.js?v={JSV}"></script>\n</body>', 1)
     open(path, 'w', encoding='utf-8', newline='\n').write(s)
     return True

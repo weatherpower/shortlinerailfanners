@@ -419,3 +419,5 @@ html.lt body.loco .prose h2 { color: #141414; }
 html.lt body.loco .facts h2 { color: var(--body); }
 html.lt .livery .crumbs a { color: var(--ink) !important; }
 .theme-btn[hidden] { display: none; }
+.foot-base { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 20px; }
+.foot-updated span { color: #f0884a; }

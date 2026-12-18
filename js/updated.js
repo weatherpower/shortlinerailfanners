@@ -2,10 +2,12 @@
 (() => {
   const foot = document.querySelector('footer.foot');
   if (!foot) return;
-  const strip = document.createElement('div');
-  strip.className = 'updated-strip';
-  strip.innerHTML = '<div class="wrap">Site last updated <span>&hellip;</span></div>';
-  foot.after(strip);
+  // Right side of the footer's bottom line; pages with their own footer get a strip under it.
+  const base = foot.querySelector('.foot-base');
+  const strip = document.createElement(base ? 'span' : 'div');
+  strip.className = base ? 'foot-updated' : 'updated-strip';
+  strip.innerHTML = base ? 'Site last updated <span>&hellip;</span>' : '<div class="wrap">Site last updated <span>&hellip;</span></div>';
+  if (base) base.append(strip); else foot.after(strip);
   const out = strip.querySelector('span');
   const show = (iso) => {
     const d = new Date(iso);
