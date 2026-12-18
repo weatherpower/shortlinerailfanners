@@ -92,6 +92,7 @@ def render_block(b):
     return ''
 
 cards = []
+lease_cards = []
 units = L['units']
 for i, u in enumerate(units):
     vs = videos_for(u['num'])
@@ -112,18 +113,19 @@ for i, u in enumerate(units):
 <h1>{e(u["mark"])} {e(u["num"])} <span>{e(u["model"])}</span></h1>
 <p class="sub">{e(u["blurb"])}</p></div></div><div class="frame"></div><div class="trim"></div>
 <div class="wrap">
-{f'<div class="hero"><img src="{thumb(hero)}" alt="{e(u["mark"])} {e(u["num"])}"></div><p class="cap">From my video.</p>' if hero else ''}
+{f'<div class="hero tall"><img src="{u["photo"]}" alt="{e(u["mark"])} {e(u["num"])}"></div><p class="cap">My photo.</p>' if u.get('photo') else (f'<div class="hero"><img src="{thumb(hero)}" alt="{e(u["mark"])} {e(u["num"])}"></div><p class="cap">From my video.</p>' if hero else '')}
 <div class="cols"><article class="prose"><h2 class="first">History</h2>{note}{story}
 {sources_html(u["sources"])}</article>{facts}</div>
-<section><div class="head"><h2>My videos of {e(u["mark"])} {e(u["num"])}</h2><span class="note">{len(vs)} video{'s' if len(vs)!=1 else ''}</span></div>{vid_grid(vs)}</section>
+{(f'<section><div class="head"><h2>My videos of {e(u["mark"])} {e(u["num"])}</h2><span class="note">{len(vs)} video' + ('s' if len(vs)!=1 else '') + f'</span></div>{vid_grid(vs)}</section>') if vs else ''}
 <nav class="pn"><a href="/locomotives/{prev["id"]}/">&larr; {e(prev["mark"])} {e(prev["num"])}</a><a href="/locomotives/">All locomotives</a><a href="/locomotives/{nxt["id"]}/">{e(nxt["mark"])} {e(nxt["num"])} &rarr;</a></nav>
 </div>"""
     write(f'locomotives/{u["id"]}/index.html', page(f'{u["mark"]} {u["num"]} {u["model"]}', u['blurb'], body,
           thumb(hero) if hero else None, f'locomotives/{u["id"]}/', 'unit paint-' + u['paint']))
-    cards.append(f'<a class="paint-{u["paint"]}" href="/locomotives/{u["id"]}/"><img loading="lazy" src="{thumb(hero)}" alt=""><i class="band"></i><div class="t"><b>{e(u["mark"])} {e(u["num"])}</b><span>{e(u["model"])} &middot; built {e(u["built"])} as {e(u["first"])}</span><p>{e(u["blurb"])}</p></div></a>')
+    img = u.get('photo') or thumb(hero)
+    (lease_cards if u.get('lease') else cards).append(f'<a class="paint-{u["paint"]}" href="/locomotives/{u["id"]}/"><img loading="lazy" src="{img}" alt=""><i class="band"></i><div class="t"><b>{e(u["mark"])} {e(u["num"])}</b><span>{e(u["model"])} &middot; built {e(u["built"])} as {e(u["first"])}</span><p>{e(u["blurb"])}</p></div></a>')
 
 write('locomotives/index.html', page('Kiamichi locomotives', 'The real history of every Kiamichi Railroad engine I have filmed, from its first railroad to today.',
   '<div class="wrap"><h1 style="margin-top:28px">Kiamichi locomotives</h1><p class="sub">The engines I film on the Kiamichi Railroad, and where each one really came from. Every unit started on a different railroad, some more than 50 years ago.</p>'
-  f'<div class="locos">{"".join(cards)}</div><p class="note small" style="margin-top:24px">Histories come from published locomotive rosters, which are linked on each page. Where they disagree, the page says so. Looking for every unit I have caught? See the <a href="/roster/">roster</a>.</p></div>',
+  f'<div class="locos">{"".join(cards)}</div><h2 style="margin-top:36px">Leased units</h2><p class="sub" style="font-size:16px">Engines from other railroads working on the Kiamichi.</p><div class="locos">{"".join(lease_cards)}</div><p class="note small" style="margin-top:24px">Histories come from published locomotive rosters, which are linked on each page. Where they disagree, the page says so. Looking for every unit I have caught? See the <a href="/roster/">roster</a>.</p></div>',
   path='locomotives/'))
 print('built', len(units), 'unit pages')

@@ -19,6 +19,14 @@
   "rrpa7167": {
    "name": "Railroad Picture Archives, HLCX 7167",
    "url": "https://www.rrpicturearchives.net/locoPicture.aspx?id=2585"
+  },
+  "rrpa3350": {
+   "name": "Railroad Picture Archives, CCHT 3350",
+   "url": "https://www.rrpicturearchives.net/locomotives/ccht-3350/173568"
+  },
+  "rrpa8038": {
+   "name": "Railroad Picture Archives, HLCX 8038",
+   "url": "https://www.rrpicturearchives.net/locomotives/hlcx-8038/149694"
   }
  },
  "units": [
@@ -685,6 +693,72 @@
    ],
    "hero": "kTXFIKma3EU",
    "mark": "KRR"
+  },
+  {
+   "id": "cch-3350",
+   "num": "3350",
+   "mark": "CCH",
+   "lease": true,
+   "paint": "gw",
+   "model": "SD40-2",
+   "builder": "EMD",
+   "built": "August 1979",
+   "serial": "786216-8",
+   "hp": "3,000 hp, 16-cylinder EMD 645",
+   "first": "Burlington Northern 8038",
+   "photo": "/img/locos/cch-3350.jpg",
+   "chain": [
+    "Burlington Northern 8038",
+    "BNSF 8038",
+    "Helm lease HLCX 8038",
+    "Columbus & Chattahoochee 3350",
+    "Leased to the Kiamichi"
+   ],
+   "sources": [
+    "rrpa3350",
+    "rrpa8038"
+   ],
+   "note": "Rosters list this unit under several reporting marks during 2012 and 2013 (CCH, CCR, CAGY and CCHT), and they give no dates for when it changed owners.",
+   "blurb": "A Columbus & Chattahoochee SD40-2 on lease to the Kiamichi. It started out in 1979 as Burlington Northern 8038.",
+   "history": [],
+   "story": [
+    [
+     "p",
+     "3350 is not a Kiamichi engine. It belongs to the Columbus & Chattahoochee, another Genesee & Wyoming railroad, which runs out of Columbus, Georgia. That is the C herald on its nose. G&W moves engines between its railroads when one needs extra power, and 3350 has been on loan to the Kiamichi."
+    ],
+    [
+     "h",
+     "Burlington Northern 8038"
+    ],
+    [
+     "p",
+     "EMD built it in August 1979 as Burlington Northern 8038, serial 786216-8. It is a close cousin of KRR 7167: both are 1979 Burlington Northern SD40-2s, built a few weeks apart."
+    ],
+    [
+     "p",
+     "It stayed in the fleet through the 1995 merger that created BNSF, running as BNSF 8038."
+    ],
+    [
+     "h",
+     "Helm, then G&W orange"
+    ],
+    [
+     "p",
+     "BNSF sold it to Helm, the same leasing company 7167 went through, and it became HLCX 8038. In 2012 it was photographed on its way to a G&W shop in Cedar Springs, Georgia for a coat of G&W orange and black, and it came out as 3350."
+    ],
+    [
+     "p",
+     "One photographer noted that at first it never actually worked on the Columbus & Chattahoochee itself. It ran on the sister road, the Hilton & Albany in Georgia, and in 2013 it was photographed in the Florida panhandle. By 2022 it was back in Columbus, Georgia, working the Columbus & Chattahoochee."
+    ],
+    [
+     "h",
+     "On the Kiamichi"
+    ],
+    [
+     "p",
+     "Now it is on lease to the Kiamichi. When I caught it, it was leading with KRR 3381 right behind it."
+    ]
+   ]
   }
  ]
 }
