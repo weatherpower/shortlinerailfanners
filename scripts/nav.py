@@ -131,7 +131,7 @@ def apply_all():
     for d, _, files in os.walk(ROOT):
         if any(x in d for x in ('.git', '_test', 'node_modules')): continue
         for f in files:
-            if f == 'index.html' and apply(os.path.join(d, f)): n += 1
+            if f in ('index.html', '404.html') and apply(os.path.join(d, f)): n += 1
     print('header on', n, 'pages')
 
 if __name__ == '__main__':
