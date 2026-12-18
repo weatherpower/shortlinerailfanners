@@ -36,6 +36,7 @@ MENU = [
 ]
 # Notifications under the bell. Newest first. Change the id to show it as new again.
 NOTES = [
+  ('logo-poll-2026', '/#logo-poll', 'Vote', 'Which logo do you like?', 'I might switch to a new one with KRR 3377. Pick your favorite.'),
   ('trackage-2027', '/trackage-rights/', 'Proposed for 2027', 'KRR trackage rights on Union Pacific, Durant to Denison', 'Comments are due February 16, 2027. Read more and listen.'),
   ('chevy-2026', '/chevy/', 'In loving memory', 'Chevy Wyatt, Sooner State Railfan, 2010 to 2026', 'His tribute, and how to help his family.'),
 ]

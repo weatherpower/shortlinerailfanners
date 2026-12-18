@@ -17,7 +17,7 @@
 <link rel="apple-touch-icon" href="img/icon-180.png">
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.css" integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK" crossorigin="anonymous">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&display=swap">
-<link rel="stylesheet" href="css/site.css?v=20261218k">
+<link rel="stylesheet" href="css/site.css?v=20261218l">
 </head>
 <body>
 
@@ -25,7 +25,7 @@
   <div class="wrap top-in">
     <a class="brand" href="/"><img src="/img/icon-64.png" alt="" width="40" height="40">Shortline Railfanners</a>
     <button class="theme-btn" type="button" aria-label="Switch between dark and light mode" title="Dark or light mode"><svg class="i-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg><svg class="i-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1Z"/></svg></button>
-    <div class="bell"><button class="bell-btn" type="button" aria-expanded="false" aria-label="Notifications" data-ids="trackage-2027 chevy-2026"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 22a2.5 2.5 0 0 0 2.45-2h-4.9A2.5 2.5 0 0 0 12 22Zm7-6V11a7 7 0 0 0-5.5-6.84V3.5a1.5 1.5 0 0 0-3 0v.66A7 7 0 0 0 5 11v5l-2 2v1h18v-1l-2-2Z"/></svg><b class="bell-dot" hidden></b></button><div class="bell-panel" hidden><p class="bell-title">Notifications</p><a href="/trackage-rights/" data-id="trackage-2027"><span class="k">Proposed for 2027</span><b>KRR trackage rights on Union Pacific, Durant to Denison</b><span>Comments are due February 16, 2027. Read more and listen.</span></a><a href="/chevy/" data-id="chevy-2026"><span class="k">In loving memory</span><b>Chevy Wyatt, Sooner State Railfan, 2010 to 2026</b><span>His tribute, and how to help his family.</span></a></div></div>
+    <div class="bell"><button class="bell-btn" type="button" aria-expanded="false" aria-label="Notifications" data-ids="logo-poll-2026 trackage-2027 chevy-2026"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 22a2.5 2.5 0 0 0 2.45-2h-4.9A2.5 2.5 0 0 0 12 22Zm7-6V11a7 7 0 0 0-5.5-6.84V3.5a1.5 1.5 0 0 0-3 0v.66A7 7 0 0 0 5 11v5l-2 2v1h18v-1l-2-2Z"/></svg><b class="bell-dot" hidden></b></button><div class="bell-panel" hidden><p class="bell-title">Notifications</p><a href="/#logo-poll" data-id="logo-poll-2026"><span class="k">Vote</span><b>Which logo do you like?</b><span>I might switch to a new one with KRR 3377. Pick your favorite.</span></a><a href="/trackage-rights/" data-id="trackage-2027"><span class="k">Proposed for 2027</span><b>KRR trackage rights on Union Pacific, Durant to Denison</b><span>Comments are due February 16, 2027. Read more and listen.</span></a><a href="/chevy/" data-id="chevy-2026"><span class="k">In loving memory</span><b>Chevy Wyatt, Sooner State Railfan, 2010 to 2026</b><span>His tribute, and how to help his family.</span></a></div></div>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mainnav">Menu</button>
     <nav id="mainnav" class="mainnav" aria-label="Main">
       <div class="dd"><button type="button" aria-expanded="false">Videos<i aria-hidden="true"></i></button><div class="menu"><a href="/#videos"><b>All videos</b><span>Search every video, filter by railroad</span></a><a href="/#shorts"><b>Shorts</b><span>Quick clips</span></a><a href="/sightings/"><b>Sightings</b><span>What's been moving lately</span></a></div></div>
@@ -50,6 +50,26 @@
       <p class="desc" id="latest-desc"></p>
       <p><a id="latest-link" href="https://www.youtube.com/@shortlinerailfanners" target="_blank" rel="noopener">Watch on YouTube</a></p>
     </div>
+  </section>
+
+  <section id="logo-poll" class="poll">
+    <div class="head"><h2>Which logo do you like?</h2></div>
+    <p class="poll-lead">I'm thinking about a new logo for the channel, with KRR 3377 rolling out of the dark. Pick your favorite.</p>
+    <div class="poll-opts">
+      <div class="poll-opt">
+        <img src="img/logo-3377.webp" width="640" height="640" alt="New logo: KRR 3377 at night with its headlights on, over the words Shortline Railfanners" loading="lazy">
+        <b>The new one</b>
+        <button type="button" data-vote="new">Vote for the new one</button>
+        <div class="poll-res"><span class="poll-bar"><i></i></span><span class="poll-num"></span></div>
+      </div>
+      <div class="poll-opt">
+        <img src="img/icon-512.png" width="512" height="512" alt="Current logo: round orange Shortline Railfanners badge" loading="lazy">
+        <b>The current one</b>
+        <button type="button" data-vote="old">Keep the current one</button>
+        <div class="poll-res"><span class="poll-bar"><i></i></span><span class="poll-num"></span></div>
+      </div>
+    </div>
+    <p class="poll-msg" role="status">One vote each. You can change your mind.</p>
   </section>
 
   <section id="videos">
@@ -150,6 +170,7 @@
 <script src="js/map.js?v=20261205c"></script>
 <script src="https://weatherpower.app/widgets/embed.js" async></script>
 <script>if (location.hostname === "localhost") document.querySelectorAll('.wx iframe').forEach((f) => { f.src = f.src.replace("https://weatherpower.app/widgets/", "http://localhost:8766/"); });</script>
+<script src="/js/poll.js?v=20261218a"></script>
 <script src="/js/updated.js?v=20261218b"></script>
 <script src="/js/nav.js?v=20261218c"></script>
 </body>

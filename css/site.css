@@ -421,3 +421,23 @@ html.lt .livery .crumbs a { color: var(--ink) !important; }
 .theme-btn[hidden] { display: none; }
 .foot-base { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 20px; }
 .foot-updated span { color: #f0884a; }
+
+/* ===== Logo poll ===== */
+.poll { scroll-margin-top: 80px; }
+.poll-lead { margin: 0 0 16px; color: var(--muted); }
+.poll-opts { display: grid; grid-template-columns: repeat(2, minmax(0, 300px)); gap: 18px; }
+.poll-opt { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px; text-align: center; }
+.poll-opt.mine { border-color: var(--krr); }
+.poll-opt img { width: 100%; max-width: 210px; height: auto; display: block; margin: 0 auto 12px; border-radius: 50%; }
+.poll-opt b { display: block; margin-bottom: 10px; }
+.poll-opt button { width: 100%; min-height: 44px; padding: 8px 10px; background: var(--krr); color: #111; border: 1px solid var(--krr); border-radius: 6px; font: inherit; font-weight: 700; cursor: pointer; }
+.poll-opt button:hover { filter: brightness(1.1); }
+.poll-opt button:disabled { opacity: .6; cursor: default; }
+.voted .poll-opt button { background: none; color: inherit; border-color: var(--line); font-weight: 600; }
+.voted .poll-opt.mine button { border-color: var(--krr); cursor: default; }
+.poll-res { display: none; margin-top: 12px; font-size: 14px; }
+.voted .poll-res { display: block; }
+.poll-bar { display: block; height: 10px; border-radius: 5px; background: var(--line); overflow: hidden; margin-bottom: 6px; }
+.poll-bar i { display: block; height: 100%; width: 0; background: var(--krr); transition: width .5s; }
+.poll-msg { margin: 14px 0 0; color: var(--muted); font-size: 14px; }
+@media (max-width: 480px) { .poll-opts { gap: 12px; } .poll-opt { padding: 12px 10px; } }
