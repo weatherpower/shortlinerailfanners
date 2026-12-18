@@ -30,3 +30,27 @@
     if (a) closeAll();
   });
 })();
+
+// Notification bell: dot shows until the panel has been opened once for the current set.
+(() => {
+  const btn = document.querySelector('.bell-btn');
+  if (!btn) return;
+  const panel = document.querySelector('.bell-panel');
+  const dot = btn.querySelector('.bell-dot');
+  const KEY = 'slr-notes-seen';
+  const ids = btn.dataset.ids.split(' ');
+  const seen = new Set(JSON.parse(localStorage.getItem(KEY) || '[]'));
+  const unread = ids.filter((i) => !seen.has(i));
+  if (unread.length) { dot.hidden = false; dot.textContent = unread.length; }
+  panel.querySelectorAll('a').forEach((a) => { if (!seen.has(a.dataset.id)) a.classList.add('new'); });
+  const close = () => { panel.hidden = true; btn.setAttribute('aria-expanded', 'false'); };
+  btn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const open = panel.hidden;
+    panel.hidden = !open;
+    btn.setAttribute('aria-expanded', String(open));
+    if (open) { localStorage.setItem(KEY, JSON.stringify(ids)); dot.hidden = true; }
+  });
+  document.addEventListener('click', (e) => { if (!panel.contains(e.target)) close(); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
+})();

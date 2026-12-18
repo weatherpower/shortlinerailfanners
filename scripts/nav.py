@@ -2,7 +2,7 @@
 Replaces <header class="top">...</header> in every index.html and adds js/nav.js."""
 import os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-JSV = '20261218a'
+JSV = '20261218b'
 MENU = [
   ('videos', 'Videos', [
     ('/#videos', 'All videos', 'Search every video, filter by railroad'),
@@ -34,6 +34,12 @@ MENU = [
     ('https://weatherpower.app', 'WeatherPower', 'Weather by the same guy'),
   ]),
 ]
+# Notifications under the bell. Newest first. Change the id to show it as new again.
+NOTES = [
+  ('trackage-2027', '/trackage-rights/', 'Proposed for 2027', 'KRR trackage rights on Union Pacific, Durant to Denison', 'Comments are due February 16, 2027. Read more and listen.'),
+  ('chevy-2026', '/chevy/', 'In loving memory', 'Chevy Wyatt, Sooner State Railfan, 2010 to 2026', 'His tribute, and how to help his family.'),
+]
+
 SECTION = {'locomotives': 'locomotives', 'roster': 'locomotives', 'horns': 'locomotives',
            'krr-history': 'history', 'dqe-history': 'history', 'trackage-rights': 'history',
            'kiamichi': 'railfanning', 'scanner': 'railfanning', 'guide': 'railfanning',
@@ -49,6 +55,12 @@ def header(section=''):
         groups.append(f'<div{cur}><button type="button" aria-expanded="false">{label}<i aria-hidden="true"></i></button><div class="menu">{links}</div></div>')
     return ('<header class="top">\n  <div class="wrap top-in">\n'
             '    <a class="brand" href="/"><img src="/img/icon-64.png" alt="" width="40" height="40">Shortline Railfanners</a>\n'
+            '    <div class="bell"><button class="bell-btn" type="button" aria-expanded="false" aria-label="Notifications" data-ids="' + ' '.join(n[0] for n in NOTES) + '">'
+            '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 22a2.5 2.5 0 0 0 2.45-2h-4.9A2.5 2.5 0 0 0 12 22Zm7-6V11a7 7 0 0 0-5.5-6.84V3.5a1.5 1.5 0 0 0-3 0v.66A7 7 0 0 0 5 11v5l-2 2v1h18v-1l-2-2Z"/></svg>'
+            '<b class="bell-dot" hidden></b></button>'
+            '<div class="bell-panel" hidden><p class="bell-title">Notifications</p>' +
+            ''.join(f'<a href="{h}" data-id="{i}"><span class="k">{k}</span><b>{t}</b><span>{d}</span></a>' for i, h, k, t, d in NOTES) +
+            '</div></div>\n'
             '    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mainnav">Menu</button>\n'
             '    <nav id="mainnav" class="mainnav" aria-label="Main">\n      ' + '\n      '.join(groups) + '\n'
             '      <a class="yt" href="https://www.youtube.com/@shortlinerailfanners?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a>\n'
