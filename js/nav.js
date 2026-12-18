@@ -54,3 +54,19 @@
   document.addEventListener('click', (e) => { if (!panel.contains(e.target)) close(); });
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
 })();
+
+// Dark / light mode. Dark is the default; the choice is remembered.
+(() => {
+  const b = document.querySelector('.theme-btn');
+  if (!b) return;
+  const root = document.documentElement;
+  if (root.hasAttribute('data-fixed')) { b.hidden = true; return; }
+  const sync = () => b.setAttribute('aria-pressed', String(root.classList.contains('lt')));
+  sync();
+  b.addEventListener('click', () => {
+    const lt = !root.classList.contains('lt');
+    root.classList.toggle('lt', lt);
+    try { localStorage.setItem('slr-theme', lt ? 'light' : 'dark'); } catch (e) {}
+    sync();
+  });
+})();

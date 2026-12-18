@@ -2,7 +2,7 @@
 Run: python scripts/build_locos.py   (then bump nothing: pages link css/locos.css?v=VER)"""
 import json, os, html, re, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-VER = '20261217c'
+VER = '20261218e'
 L = json.load(open(os.path.join(ROOT, 'data/locos.json'), encoding='utf-8'))
 V = json.load(open(os.path.join(ROOT, 'data/videos.json'), encoding='utf-8'))
 V = V['videos'] if isinstance(V, dict) else V
@@ -11,11 +11,11 @@ e = lambda s: html.escape(str(s), quote=True)
 thumb = lambda vid: f'https://i.ytimg.com/vi/{vid}/hqdefault.jpg'
 def nice_date(d): dt = datetime.date.fromisoformat(d[:10]); return dt.strftime('%B ') + str(dt.day) + dt.strftime(', %Y')
 
-def videos_for(num):
-    out = []
+def videos_for(num, extra=()):
+    out = [x for x in V if x['id'] in extra]
     for x in V:
         if f'KRR {num}' in (x.get('units') or []) or re.search(r'(?<!\d)' + num + r'(?!\d)', x.get('title', '')) or ('KRR ' + num) in x.get('description', ''):
-            out.append(x)
+            if x not in out: out.append(x)
     return sorted(out, key=lambda x: x.get('published', ''), reverse=True)
 
 def page(title, desc, body, image=None, path='', body_class=''):
@@ -35,7 +35,7 @@ def page(title, desc, body, image=None, path='', body_class=''):
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/img/icon-32.png">
 <link rel="apple-touch-icon" href="/img/icon-180.png">
-<link rel="stylesheet" href="/css/site.css?v=20261218f">
+<link rel="stylesheet" href="/css/site.css?v=20261218i">
 <link rel="stylesheet" href="/css/locos.css?v={VER}">
 </head>
 <body class="{body_class}">
@@ -95,7 +95,7 @@ cards = []
 lease_cards = []
 units = L['units']
 for i, u in enumerate(units):
-    vs = videos_for(u['num'])
+    vs = videos_for(u['num'], u.get('videos', ()))
     hero = None
     for pv in vs:
         if not pv.get('short'): hero = pv['id']; break
@@ -120,7 +120,7 @@ for i, u in enumerate(units):
 <nav class="pn"><a href="/locomotives/{prev["id"]}/">&larr; {e(prev["mark"])} {e(prev["num"])}</a><a href="/locomotives/">All locomotives</a><a href="/locomotives/{nxt["id"]}/">{e(nxt["mark"])} {e(nxt["num"])} &rarr;</a></nav>
 </div>"""
     write(f'locomotives/{u["id"]}/index.html', page(f'{u["mark"]} {u["num"]} {u["model"]}', u['blurb'], body,
-          thumb(hero) if hero else None, f'locomotives/{u["id"]}/', 'unit paint-' + u['paint']))
+          thumb(hero) if hero else None, f'locomotives/{u["id"]}/', 'loco paint-' + u['paint']))
     img = u.get('photo') or thumb(hero)
     (lease_cards if u.get('lease') else cards).append(f'<a class="paint-{u["paint"]}" href="/locomotives/{u["id"]}/"><img loading="lazy" src="{img}" alt=""><i class="band"></i><div class="t"><b>{e(u["mark"])} {e(u["num"])}</b><span>{e(u["model"])} &middot; built {e(u["built"])} as {e(u["first"])}</span><p>{e(u["blurb"])}</p></div></a>')
 

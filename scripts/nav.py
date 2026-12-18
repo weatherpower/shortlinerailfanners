@@ -2,7 +2,7 @@
 Replaces <header class="top">...</header> in every index.html and adds js/nav.js."""
 import os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-JSV = '20261218b'
+JSV = '20261218c'
 MENU = [
   ('videos', 'Videos', [
     ('/#videos', 'All videos', 'Search every video, filter by railroad'),
@@ -55,6 +55,9 @@ def header(section=''):
         groups.append(f'<div{cur}><button type="button" aria-expanded="false">{label}<i aria-hidden="true"></i></button><div class="menu">{links}</div></div>')
     return ('<header class="top">\n  <div class="wrap top-in">\n'
             '    <a class="brand" href="/"><img src="/img/icon-64.png" alt="" width="40" height="40">Shortline Railfanners</a>\n'
+            '    <button class="theme-btn" type="button" aria-label="Switch between dark and light mode" title="Dark or light mode">'
+            '<svg class="i-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg>'
+            '<svg class="i-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1Z"/></svg></button>\n'
             '    <div class="bell"><button class="bell-btn" type="button" aria-expanded="false" aria-label="Notifications" data-ids="' + ' '.join(n[0] for n in NOTES) + '">'
             '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 22a2.5 2.5 0 0 0 2.45-2h-4.9A2.5 2.5 0 0 0 12 22Zm7-6V11a7 7 0 0 0-5.5-6.84V3.5a1.5 1.5 0 0 0-3 0v.66A7 7 0 0 0 5 11v5l-2 2v1h18v-1l-2-2Z"/></svg>'
             '<b class="bell-dot" hidden></b></button>'
@@ -70,6 +73,9 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="
          '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&display=swap">')
 LABEL = {k: l for k, l, _ in MENU}
 KEEP_FOOT = ('chevy',)  # pages with their own footer
+FIXED_THEME = ('krr-history', 'dqe-history', 'trackage-rights', 'chevy', 'wrapped')  # own look, no light mode
+THEME_JS = ('<script>try{if(!document.documentElement.hasAttribute("data-fixed")&&localStorage.getItem("slr-theme")==="light")'
+            'document.documentElement.classList.add("lt")}catch(e){}</script>')
 
 def footer():
     cols = ''.join(f'<div><h4>{label}</h4>' + ''.join(
@@ -102,6 +108,10 @@ def apply(path):
     s = open(path, encoding='utf-8').read()
     if '<header class="top">' not in s: return False
     s = re.sub(r'<header class="top">.*?</header>', lambda m: header(SECTION.get(top, '')), s, count=1, flags=re.S)
+    if 'slr-theme' not in s:
+        s = s.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n' + THEME_JS, 1)
+    if top in FIXED_THEME and '<html lang="en" data-fixed>' not in s:
+        s = s.replace('<html lang="en">', '<html lang="en" data-fixed>', 1)
     if 'fonts.googleapis.com/css2?family=Barlow+Condensed' not in s:
         s = re.sub(r'(<link rel="stylesheet" href="/?css/site\.css)', FONTS + '\n' + r'\1', s, count=1)
     if top not in KEEP_FOOT:
