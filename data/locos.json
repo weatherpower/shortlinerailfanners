@@ -43,7 +43,60 @@
     "After its Southern Pacific years it went to RailAmerica's Central Oregon & Pacific as CORP 4073, and rosters also list it under the Kyle Railroad, another RailAmerica line, before it came to the Kiamichi. It kept 4073 the whole way.",
     "On the Kiamichi it is one of the units I have filmed the most. Its horn has changed more than once, which I caught on camera in September 2025."
    ],
-   "blog": "the-tunnel-motor-in-the-pines"
+   "story": [
+    [
+     "p",
+     "Look at the back half of 4073 and something is off compared to the other Kiamichi engines. The radiators are not up on top of the hood where they usually are. They are down low, with big intake grilles along the walkway. That is because 4073 is a tunnel motor."
+    ],
+    [
+     "h",
+     "Why tunnel motors exist"
+    ],
+    [
+     "p",
+     "Southern Pacific ran long, heavy trains over mountains like the Sierra Nevada, through tunnels and snow sheds. When several engines work hard in a tunnel, hot exhaust gathers at the ceiling. A normal SD40-2 pulls its cooling air from the top of the hood, right where that hot air is, and the engines overheat."
+    ],
+    [
+     "p",
+     "EMD's fix was to move the radiator air intakes low on the rear of the engine so it breathes the cooler air near the floor of the tunnel. That version was called the SD40T-2, and Southern Pacific and the Rio Grande were its buyers."
+    ],
+    [
+     "h",
+     "Southern Pacific 8571"
+    ],
+    [
+     "p",
+     "4073 was built by EMD in February 1979 as Southern Pacific 8571, serial 786174-73. Southern Pacific was merged into Union Pacific in 1996, and plenty of SP tunnel motors were sold off to smaller railroads."
+    ],
+    [
+     "p",
+     "This one went to RailAmerica's Central Oregon & Pacific, which runs over the Siskiyou mountains between Oregon and California, as CORP 4073. It is also listed under the Kyle Railroad in Kansas before RailAmerica moved it to the Kiamichi. It has carried 4073 since leaving Southern Pacific."
+    ],
+    [
+     "h",
+     "On the Kiamichi"
+    ],
+    [
+     "p",
+     "There are no tunnels on the Kiamichi to worry about, but 4073 has been one of the line's regulars for as long as I have been filming. It leads a lot of the freights I catch."
+    ],
+    [
+     "video",
+     "MD9HYXTyI1s",
+     "4073 leading an eastbound on Labor Day 2026, with 3381 in the consist."
+    ],
+    [
+     "p",
+     "One thing that keeps changing on it is the horn. It got a new one, and in September 2025 I caught that it had changed again."
+    ],
+    [
+     "video",
+     "T2JF0ueDTLg",
+     "The day I noticed 4073's horn had changed again."
+    ]
+   ],
+   "paint": "red",
+   "mark": "KRR"
   },
   {
    "id": "krr-4080",
@@ -70,12 +123,44 @@
     "Canadian Pacific took full control of the Soo Line in 1990, and the engine became CP 787. After CP let it go, RailAmerica bought it for the Missouri & Northern Arkansas as MNA 4080, and it later came over to the Kiamichi still wearing 4080.",
     "It is tied with 4073 as the unit I have caught most often, from Idabel to Garvin."
    ],
-   "blog": "soo-line-787"
+   "story": [
+    [
+     "p",
+     "If a Kiamichi train comes through, there is a good chance 4073 or 4080 is on it. 4080 is the more ordinary-looking of the two, a plain SD40-2, but it has come a long way."
+    ],
+    [
+     "h",
+     "Soo Line 787"
+    ],
+    [
+     "p",
+     "EMD built it in October 1975 as Soo Line 787, serial 75604-1. The Soo Line ran across Minnesota, Wisconsin, Michigan and the Dakotas, and Canadian Pacific had owned a big share of it for decades."
+    ],
+    [
+     "p",
+     "The SD40-2 was the engine of its time. EMD built close to 4,000 of them from 1972 into the late 1980s, and many are still working today on short lines like the Kiamichi."
+    ],
+    [
+     "h",
+     "Canadian Pacific, then RailAmerica"
+    ],
+    [
+     "p",
+     "Canadian Pacific took full control of the Soo Line in 1990 and the engine became CP 787. After CP let it go, RailAmerica bought it for the Missouri & Northern Arkansas as MNA 4080. Like several Kiamichi engines, it then moved over from the MNA and kept its number."
+    ],
+    [
+     "video",
+     "Q4CctrHM2GA",
+     "4080 leading a train through Garvin, August 2025."
+    ]
+   ],
+   "paint": "red",
+   "mark": "KRR"
   },
   {
    "id": "krr-3219",
    "num": "3219",
-   "model": "SD40",
+   "model": "SD40-2",
    "builder": "EMD",
    "built": "January 1971",
    "serial": "37004",
@@ -96,15 +181,78 @@
     "trainweb",
     "dieselshop"
    ],
-   "note": "Rosters list 3219 as an SD40 by build. It is often called an SD40-2 because of later upgrades.",
-   "blurb": "My favorite unit. A 1971 Penn Central SD40 that went through Conrail, California and Kansas before the Kiamichi renumbered it 3219.",
+   "blurb": "My favorite unit. Built in 1971 as Penn Central 6278, it went through Conrail, California and Kansas before the Kiamichi renumbered it 3219.",
    "history": [
     "3219 started life in January 1971 as Penn Central 6278, an EMD SD40. Penn Central had filed for bankruptcy the summer before, so the engine was delivered to a railroad that was already broke. When Conrail took over in 1976 it kept the number 6278.",
     "From there it went into EMD's lease fleet and then west to California, first as Northwestern Pacific 6412 and then as California Northern 4097. It kept 4097 through RailAmerica's Central Oregon & Pacific and Kyle Railroad before reaching the Kiamichi, which later renumbered it 3219.",
     "I first caught it as 3219 in January 2023, calling it their new engine. My mom filmed it leading the morning train on January 14, 2023."
    ],
-   "blog": "krr-3219-nine-names",
-   "hero": "T-r7cvKVEa0"
+   "hero": "T-r7cvKVEa0",
+   "story": [
+    [
+     "p",
+     "When 3219 showed up in January 2023 I called it the Kiamichi's new engine. It was new to the Kiamichi. The engine itself was already 52 years old, and 3219 was at least its ninth number."
+    ],
+    [
+     "h",
+     "Built for a railroad that was already broke"
+    ],
+    [
+     "p",
+     "EMD finished it in January 1971 as Penn Central 6278, serial 37004. Penn Central was the 1968 merger of the Pennsylvania and New York Central, the biggest railroad merger in American history at the time, and it went bankrupt in June 1970. So 6278 rolled out to a railroad that was already in bankruptcy."
+    ],
+    [
+     "p",
+     "It is an SD40-2: 3,000 horsepower from a turbocharged 16-cylinder EMD 645 engine, riding on two three-axle trucks. That was the standard six-axle freight engine of its day, and it is still the backbone of the Kiamichi."
+    ],
+    [
+     "h",
+     "Conrail, then a lease fleet"
+    ],
+    [
+     "p",
+     "In 1976 the government folded Penn Central and several other broke northeastern railroads into Conrail. 6278 kept its number. Later the engine went into EMD's own lease fleet, where engines are rented out to whoever needs them."
+    ],
+    [
+     "h",
+     "West to California"
+    ],
+    [
+     "p",
+     "Its next home was about as far from Pennsylvania as you can get: the Northwestern Pacific in northern California, as NWP 6412. From there it became California Northern 4097. California Northern belonged to RailAmerica, a company that owned dozens of short lines, and RailAmerica moved engines between its railroads as needed."
+    ],
+    [
+     "p",
+     "As 4097 it also turns up on the rosters of two more RailAmerica lines, the Central Oregon & Pacific and the Kyle Railroad in Kansas, before it was sent to the Kiamichi, still as 4097."
+    ],
+    [
+     "h",
+     "4097 becomes 3219"
+    ],
+    [
+     "p",
+     "The Kiamichi itself had become part of RailAmerica in the 2000s, and RailAmerica was bought by Genesee & Wyoming in 2012. Under G&W the Kiamichi renumbered 4097 to 3219, and that is the engine I first caught in early January 2023."
+    ],
+    [
+     "video",
+     "4QV5SCIXKrU",
+     "The day I first caught it as 3219, January 2023."
+    ],
+    [
+     "p",
+     "A couple of weeks later my mom filmed it leading the morning train for me. That is still one of my favorite clips of it, horn and all."
+    ],
+    [
+     "h",
+     "It has family on the Kiamichi"
+    ],
+    [
+     "p",
+     "3219 is not the only Penn Central engine still working here. KRR 3379 (built as PC 6272) and KRR 3380 (built as PC 6247) came from the same EMD order, number 7290. Three engines that left the factory together around 1970 ended up on the same short line in southeast Oklahoma more than 40 years later, each by a different route."
+    ]
+   ],
+   "paint": "gw",
+   "mark": "KRR"
   },
   {
    "id": "krr-3392",
@@ -135,7 +283,51 @@
     "Rio Grande sold it to National Railway Equipment in July 1997. It went to CIT and was rebuilt for Union Pacific on February 16, 1999 as UP 4741, an SD40M-2, with a 16-cylinder engine in place of the 20. UP renumbered it 2791 in April 2002 and retired it a year later.",
     "It went back to CIT as CEFX 2791, then to the Missouri & Northern Arkansas, where it became 3392. It was relettered for the Kiamichi in July 2017."
    ],
-   "blog": "rio-grande-in-oklahoma"
+   "story": [
+    [
+     "p",
+     "From the side, 3392 does not look like the other Kiamichi six-axles. The back of its hood flares out at the top, like wings. That is the giveaway that it started life as an SD45."
+    ],
+    [
+     "h",
+     "A 20-cylinder Rio Grande engine"
+    ],
+    [
+     "p",
+     "EMD built it in March 1968 as Denver & Rio Grande Western 5328, serial 33760. The SD45 had a 20-cylinder engine making 3,600 horsepower, more than the SD40's 3,000, and that bigger engine needed bigger radiators. EMD angled them out at the top of the hood, which is where the flare comes from."
+    ],
+    [
+     "p",
+     "The Rio Grande used SD45s to drag freight over the Colorado Rockies, through Moffat Tunnel and up Tennessee Pass, some of the hardest mainline railroading in the country."
+    ],
+    [
+     "h",
+     "Rebuilt by Union Pacific"
+    ],
+    [
+     "p",
+     "The Rio Grande sold 5328 to National Railway Equipment in July 1997. It then went to CIT, a leasing company, and on February 16, 1999 it was rebuilt for Union Pacific as UP 4741, an SD40M-2."
+    ],
+    [
+     "p",
+     "The rebuild swapped the thirsty 20-cylinder engine for a 16-cylinder one, making it a 3,000 horsepower engine like an SD40-2. The body and those flared radiators stayed. UP renumbered it 2791 in April 2002 and retired it in April 2003."
+    ],
+    [
+     "h",
+     "To Arkansas, then the Kiamichi"
+    ],
+    [
+     "p",
+     "Back with CIT as CEFX 2791, it was sold to the Missouri & Northern Arkansas, which renumbered it 3392. It was relettered for the Kiamichi in July 2017."
+    ],
+    [
+     "video",
+     "2HJwfvTjeak",
+     "3392 after two weeks of no trains on the line, August 2025."
+    ]
+   ],
+   "paint": "gw",
+   "mark": "KRR"
   },
   {
    "id": "krr-3376",
@@ -160,7 +352,31 @@
     "3376 was built by General Motors Diesel in London, Ontario in February 1972 as Canadian Pacific 5571, an SD40.",
     "After CP it was rebuilt for First Union Rail's lease fleet as FURX 3004, and from there it became Kiamichi 3376."
    ],
-   "blog": "the-3300s"
+   "story": [
+    [
+     "p",
+     "3376 was built in Canada. General Motors Diesel, the Canadian side of EMD, finished it in London, Ontario in February 1972 as Canadian Pacific 5571, serial A2570."
+    ],
+    [
+     "p",
+     "Canadian Pacific bought hundreds of six-axle EMDs to haul grain, coal and potash across the prairies and through the Rockies, and 5571 was one of them."
+    ],
+    [
+     "h",
+     "Lease fleet, then Oklahoma"
+    ],
+    [
+     "p",
+     "After CP it was rebuilt for First Union Rail's lease fleet as FURX 3004. First Union Rail rented rebuilt engines to railroads that needed power without buying new, and several of today's Kiamichi engines came out of that fleet. It came to the Kiamichi as 3376."
+    ],
+    [
+     "video",
+     "r6V15FPkqjE",
+     "3376 rolling through Idabel, September 2025."
+    ]
+   ],
+   "paint": "gw",
+   "mark": "KRR"
   },
   {
    "id": "krr-3377",
@@ -186,7 +402,35 @@
     "3377 was built by General Motors Diesel in November 1966 as Canadian Pacific 5523, class DRF-30a. That makes it the oldest engine on this page.",
     "CP sold it to Alstom in 1999, which rebuilt it for First Union Rail as FURX 3007 on February 10, 2000. It was sold to the Kiamichi as 3377 in October 2013."
    ],
-   "blog": "the-3300s"
+   "story": [
+    [
+     "p",
+     "3377 is the oldest engine on the Kiamichi roster that I film. General Motors Diesel built it in London, Ontario in November 1966 as Canadian Pacific 5523, serial A2156, CP class DRF-30a."
+    ],
+    [
+     "p",
+     "It worked for CP for more than 30 years before being sold to Alstom in 1999."
+    ],
+    [
+     "h",
+     "Rebuilt by Alstom"
+    ],
+    [
+     "p",
+     "Alstom rebuilt it for First Union Rail's lease fleet and finished it as FURX 3007 on February 10, 2000. That rebuild is why rosters list it as an SD40-2 or even an SD40-3 instead of the SD40 it was built as."
+    ],
+    [
+     "p",
+     "It was sold to the Kiamichi as 3377 in October 2013."
+    ],
+    [
+     "video",
+     "I5U09trhw9M",
+     "3377 on a Sunday in Garvin, September 2025."
+    ]
+   ],
+   "paint": "gw",
+   "mark": "KRR"
   },
   {
    "id": "krr-3379",
@@ -198,7 +442,7 @@
    "hp": "3,000 hp, 16-cylinder EMD 645",
    "first": "Penn Central 6272",
    "chain": [
-    "Penn Central 6272 (SD40)",
+    "Penn Central 6272",
     "Conrail 6272",
     "EMD lease fleet (EMDX 400 / 6400)",
     "First Union Rail FURX 3026",
@@ -214,7 +458,31 @@
     "Trainweb lists 3379 as EMD serial 36998, built in January 1971 as Penn Central 6272. That is the same EMD order (7290) as 3219 and 3380.",
     "It became Conrail 6272, went into EMD's lease fleet as EMDX 400 and 6400, then to First Union Rail as FURX 3026 before coming to the Kiamichi as 3379."
    ],
-   "blog": "the-3300s"
+   "story": [
+    [
+     "p",
+     "Trainweb lists 3379 as EMD serial 36998, built in January 1971 as Penn Central 6272. That is the same EMD order, 7290, as 3219 and 3380, so three of today's Kiamichi engines started out together on Penn Central."
+    ],
+    [
+     "h",
+     "Conrail and the lease fleets"
+    ],
+    [
+     "p",
+     "Penn Central became part of Conrail in 1976 and the engine became Conrail 6272. It later went into EMD's own lease fleet as EMDX 400 and then EMDX 6400, then to First Union Rail as FURX 3026, before coming to the Kiamichi as 3379."
+    ],
+    [
+     "p",
+     "One roster, The Diesel Shop, gives a September 1978 date and a different serial for 3379. That most likely belongs to a later rebuild, but I have kept both here rather than guess."
+    ],
+    [
+     "video",
+     "Zpr4hB1WY8E",
+     "3379's horn at night, May 2023."
+    ]
+   ],
+   "paint": "gw",
+   "mark": "KRR"
   },
   {
    "id": "krr-3380",
@@ -226,7 +494,7 @@
    "hp": "3,000 hp, 16-cylinder EMD 645",
    "first": "Penn Central 6247",
    "chain": [
-    "Penn Central 6247 (SD40)",
+    "Penn Central 6247",
     "Conrail 6247",
     "Conrail 804",
     "EMD lease fleet (EMDX 6431)",
@@ -244,7 +512,36 @@
     "Conrail kept it as 6247 and later renumbered it 804. It then went through EMD's lease fleet as EMDX 6431 and First Union Rail as FURX 3027 before becoming Kiamichi 3380.",
     "Its horn sounds different from 3219's even though they come from the same Penn Central order."
    ],
-   "blog": "the-3300s"
+   "story": [
+    [
+     "p",
+     "3380 was built by EMD in December 1970 as Penn Central 6247, serial 36903. It came from the same EMD order, 7290, as 3219 and 3379."
+    ],
+    [
+     "h",
+     "Conrail 804"
+    ],
+    [
+     "p",
+     "Conrail kept it as 6247 at first and later renumbered it 804. It then went through EMD's lease fleet as EMDX 6431 and First Union Rail as FURX 3027 before becoming Kiamichi 3380."
+    ],
+    [
+     "p",
+     "Even though it came from the same Penn Central order as 3219, its horn sounds different."
+    ],
+    [
+     "video",
+     "U3PgvkjSX2o",
+     "3380 leading in Idabel, October 2022."
+    ],
+    [
+     "video",
+     "PmaGzabquq4",
+     "3380 heading west, October 2024."
+    ]
+   ],
+   "paint": "gw",
+   "mark": "KRR"
   },
   {
    "id": "krr-3381",
@@ -256,7 +553,7 @@
    "hp": "3,000 hp, 16-cylinder EMD 645",
    "first": "Louisville & Nashville 1232",
    "chain": [
-    "Louisville & Nashville 1232 (SD40)",
+    "Louisville & Nashville 1232",
     "Seaboard System 1232",
     "Seaboard System 8308",
     "CSX 8308",
@@ -275,7 +572,93 @@
     "It became Seaboard System 1232 in January 1983, was renumbered 8308 in 1984, and became CSX 8308 in April 1986. After CSX it went to VMV, then EMD's lease fleet as EMDX 6501 and First Union Rail as FURX 3043. It was sold to the Kiamichi as 3381 in November 2013.",
     "I caught it trailing behind 4073 on Labor Day 2026."
    ],
-   "blog": "the-3300s"
+   "story": [
+    [
+     "p",
+     "3381 has the longest paper trail of the group. EMD built it in April 1969 as Louisville & Nashville 1232, serial 34761."
+    ],
+    [
+     "h",
+     "Seaboard System and CSX"
+    ],
+    [
+     "p",
+     "The L&N became part of Seaboard System, which kept it as 1232 in January 1983 and renumbered it 8308 in 1984. Seaboard became CSX, and it was CSX 8308 by April 1986."
+    ],
+    [
+     "h",
+     "Through the lease fleets"
+    ],
+    [
+     "p",
+     "After CSX it went to VMV, then EMD's lease fleet as EMDX 6501, and First Union Rail as FURX 3043. It was sold to the Kiamichi as 3381 in November 2013."
+    ],
+    [
+     "video",
+     "MD9HYXTyI1s",
+     "4073 leading on Labor Day 2026, with 3381 in the consist."
+    ]
+   ],
+   "paint": "gw",
+   "mark": "KRR"
+  },
+  {
+   "id": "krr-7167",
+   "num": "7167",
+   "model": "SD40-2",
+   "builder": "GMD",
+   "built": "August 1979",
+   "serial": "A3769",
+   "hp": "3,000 hp, 16-cylinder EMD 645",
+   "first": "Burlington Northern 7167",
+   "chain": [
+    "Burlington Northern 7167",
+    "Helm lease HLCX 7167",
+    "Dallas, Garland & Northeastern (HLCX 7167)",
+    "On the Kiamichi as HLCX 7167"
+   ],
+   "sources": [
+    "trainweb",
+    "dieselshop"
+   ],
+   "paint": "helm",
+   "note": "Trainweb gives August 1979 and The Diesel Shop gives September 1979. Both agree on serial A3769.",
+   "blurb": "A Burlington Northern SD40-2 built in Canada in 1979. It is a Helm lease unit, HLCX 7167, and it has never changed its number.",
+   "history": [],
+   "story": [
+    [
+     "p",
+     "7167 is not a Kiamichi engine. It belongs to Helm, a locomotive leasing company, and runs on the Kiamichi as HLCX 7167. It also still carries the number it was born with."
+    ],
+    [
+     "p",
+     "General Motors Diesel built it in London, Ontario in 1979 as Burlington Northern 7167, serial A3769."
+    ],
+    [
+     "p",
+     "Burlington Northern was formed in 1970 from the Great Northern, Northern Pacific and Burlington, and it bought SD40-2s by the hundreds to haul coal out of Wyoming's Powder River Basin and freight across the northern plains."
+    ],
+    [
+     "h",
+     "Helm"
+    ],
+    [
+     "p",
+     "After BN it went to Helm as HLCX 7167. Leasing companies like Helm rent engines to railroads that need extra power, and 7167 was leased to the Dallas, Garland & Northeastern around Dallas before it showed up on the Kiamichi."
+    ],
+    [
+     "video",
+     "sUvpJeYViYk",
+     "3218 and 7167 in Haworth with ditch lights on, July 2022."
+    ],
+    [
+     "video",
+     "5HhcTmd0Y4g",
+     "7167 on a Friday morning, September 2023."
+    ]
+   ],
+   "hero": "kTXFIKma3EU",
+   "mark": "HLCX"
   }
  ]
 }
